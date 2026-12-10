@@ -70,6 +70,15 @@ finish(answer) 或预算耗尽
 
 **通过线：80 分。A1、A3、A7 任一为 0 则整体不通过。**
 
+## 4.1 求职版新增必做项（不计入 100 分，但缺失则项目不合格）
+
+- **MCP**：把 `sql_query`、`search_docs` 暴露为 MCP 工具，写一个最小 MCP server，并用 client 调通。
+- **HTTP 服务**：FastAPI 提供 `POST /agent`（SSE 流式返回每一步 thought/action/observation）与 `GET /health`。
+- **容器化**：Dockerfile + `docker-compose.yml`，一条命令起服务；环境变量管理密钥。
+- **可观测**：trace 接入 Langfuse 或落 JSONL，能按 request_id 回放一次完整任务。
+- **部署**：部署到可访问地址，README 附 curl 示例和 2 分钟 demo。
+
+
 ## 4. Golden Set（10 个任务）
 
 | ID | 类型 | 任务 | 期望 |
@@ -115,6 +124,13 @@ finish(answer) 或预算耗尽
 | TA24 | 集成 | G05 | 同时用到两个项目 |
 | TA25 | 评测 | 跑 10 个 golden | 输出成功率、平均步数、平均耗时、token |
 | TA26 | 文档 | 按 README 执行 | 一条命令跑通 demo |
+| TA27 | MCP | 启动 MCP server | client 能列出 4 个工具 |
+| TA28 | MCP | client 调用 sql_query | 返回查询结果，参数校验生效 |
+| TA29 | API | `POST /agent {"task":"..."}` | 200，SSE 逐步返回 |
+| TA30 | API | 缺少 task | 422，错误信息清晰 |
+| TA31 | 部署 | `docker compose up` | 服务健康，curl 可调用 |
+| TA32 | 观测 | 跑 G05 | trace 含 request_id，可按 id 回放 |
+| TA33 | 安全 | /agent 传入越权任务 | 拒绝，不调用写工具 |
 
 ## 6. 提交物
 

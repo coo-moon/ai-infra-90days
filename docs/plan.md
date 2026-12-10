@@ -1,25 +1,26 @@
-# AI 基础 + 项目实战 105 天学习计划（慢速打地基版）
+# AI 基础 + 项目实战 112 天学习计划（LLM 应用求职版）
 
-> 2026-12-14 → 2027-03-28｜工作日 1.5h、周末 4h，合计约 230h｜Python 零基础、AI 零基础适用
+> 2026-12-14 → 2027-04-04｜工作日 1.5h、周末 4h，合计约 250h｜Python 零基础、AI 零基础适用
 
 ## 这份计划怎么排的
 
 - **节奏**：每周只推进一个主题；每个概念都配练习；第 8 周整周复习 + 春节休息
-- **顺序**：Python → 数据工具 → 数学 → 机器学习 → 深度学习 → Transformer → LLM 应用
+- **顺序**：Python → 数据工具 → 数学 → 机器学习 → 深度学习 → Transformer → LLM 应用工程化 → 服务化项目 → 面试冲刺
 - **门槛**：假设你 Python 零基础、AI 零基础；不要求 C++，不要求 GPU
-- **产出**：每周一个可运行的小项目；5 个里程碑；结课有 3 个可展示作品
-- **不在本期**：AI Infra、分布式训练、CUDA、Agent 工程化——放在下一个 90 天
+- **产出**：每周一个可运行的小项目；6 个里程碑；结课有 3 个可展示作品
+- **不在本期**：AI Infra、分布式训练、CUDA、大模型预训练——放在下一个阶段；本期目标是 LLM 应用开发求职
 
-## 五个阶段
+## 六个阶段
 
 | 阶段 | 主题 | 核心内容 |
 |:--|:--|:--|
 | 第 1 月（W1-W4） | Python + 数据工具 + 数学 | Python 语法、文件/类/模块、NumPy/Pandas/Matplotlib、线代/微积分/概率 |
 | 第 2 月（W5-W8） | 机器学习 + 神经网络 + 缓冲 | 线性/逻辑回归、评估、经典 ML、泰坦尼克项目、numpy 手写 MLP、春节复习 |
-| 第 3 月（W9-W13） | PyTorch + Transformer + LLM 应用 | PyTorch、CNN/迁移学习、Attention 论文精读、mini Transformer、RAG/Agent 结课 |
-| 项目周（W14-W15） | 两个可展示的项目 | PostgreSQL Text-to-SQL Agent；手写 ReAct Agent 系统；评测、文档与作品集 |
+| 第 3 月（W9-W13） | PyTorch + Transformer + LLM 应用 | PyTorch、CNN/迁移学习、Attention 论文精读、mini Transformer、RAG 服务化与评测 |
+| 项目周（W14-W15） | 两个可展示的服务化项目 | Text-to-SQL Agent 服务；手写 ReAct + MCP Agent 服务；评测、部署与作品集 |
+| 第 16 周（W16） | 面试冲刺 | 简历叙事、Python/SQL 手撕、LLM 八股、系统设计、模拟面试、投递 |
 
-## 15 周总览
+## 16 周总览
 
 | 周 | 主题 | 学完能做什么 | 课程/书 | 博客/论文 | 练习 | 周末产出 |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -35,9 +36,10 @@
 | W10 | 深度学习进阶 | 理解优化器/正则/CNN，能迁移学习 | CS231n / d2l | LeCun《Deep Learning》综述 | 图像分类项目 | M2 项目报告 |
 | W11 | Transformer 原理 | 能手写 attention，讲清论文每一节 | Attention 论文 / Illustrated Transformer | 论文精读 | 手写 attention + 架构图 | M3 图解笔记 |
 | W12 | mini Transformer | 能训练一个字符级 Transformer | Annotated Transformer / nanoGPT | The Annotated Transformer | 文本生成 | 可运行的 mini GPT |
-| W13 | LLM 应用与结课 | 能搭 RAG + 简单 Agent | llm-universe / API 文档 | Illustrated GPT-2 | RAG 问答 | M4 结课项目 |
-| W14 | 项目一：PostgreSQL Text-to-SQL Agent | 能独立完成 schema 抽取、SQL 生成、执行反馈自修复与评测 | PostgreSQL 文档 / DIN-SQL | DIN-SQL / BIRD 指标 | 50 题评测 + 错误分析 | SQL Agent + 评测报告 |
-| W15 | 项目二：简易 Agent 系统 | 能手写 ReAct 循环、工具层、trace 与评测 | ReAct 论文 / API 文档 | ReAct / Building Effective Agents | 10 任务 golden set | 数据分析助手 + 作品集 |
+| W13 | LLM 应用工程化 | 能把 RAG 做成可部署、可评测、可观测的服务 | FastAPI / RAGAS / Langfuse | RAG / Prompt 工程 | RAG 服务 + 评测报告 | 可部署的 RAG API |
+| W14 | 项目一：Text-to-SQL Agent（服务化） | 能独立完成 schema 抽取、SQL 生成、自修复、评测与部署 | PostgreSQL / DIN-SQL / FastAPI | DIN-SQL / BIRD 指标 | 50 题评测 + 压测 | 可访问的 SQL Agent 服务 |
+| W15 | 项目二：Agent 系统（服务化 + MCP） | 能手写 ReAct、工具层、MCP、trace、评测与部署 | ReAct / MCP / Langfuse | ReAct / Building Effective Agents | 10 任务 golden set | 可访问的 Agent 服务 |
+| W16 | 面试冲刺 | 能投递并应对 LLM 应用开发面试 | LeetCode / 系统设计 / 八股 | — | 20 代码 + 20 SQL + 80 八股 | 简历 + 投递表 + 模拟面试 |
 
 ## 每日时间模板
 
@@ -77,18 +79,23 @@
 - 验收：1) 手写 scaled dot-product + multi-head attention 并通过数值测试；2) 逐段讲清 Attention 论文；3) 画出架构图并解释每个模块；4) 一页纸公式 + 图解笔记
 - 说明：Transformer 是后面所有 LLM 工作的地基
 
-### M4（第 13 周末，D91）：mini Transformer + LLM 应用
+### M4（第 13 周末，D91）：可部署的 RAG 服务
 
-- 验收：1) 训练字符级 Transformer 生成文本；2) 搭一个可用的 RAG 文档问答；3) 写一篇图解 Transformer 博客；4) 结课项目 + 下一阶段路线
-- 说明：作品集 > 证书；这三个产出足够支撑一次转岗面试
+- 验收：1) FastAPI /chat 流式接口可用；2) 混合检索 + rerank，在 30 条 QA 上 Recall@5 ≥0.80；3) Docker Compose 一条命令起服务；4) Langfuse 有 trace 与成本数据
+- 说明：这一步把你从会写脚本变成能交付服务
 
-### M5（第 15 周末，D105）：两个可展示的项目
+### M5（第 15 周末，D105）：两个可展示的服务化项目
 
-- 验收：1) Text-to-SQL 在 50 题上执行准确率 ≥60%，且有 baseline 对比与错误分析；2) Agent 10 任务成功率 ≥70%，有 trace、步数与成本数据；3) 两个项目都能一条命令跑起来；4) README + 架构图 + 2 分钟 demo + 技术博客
-- 说明：这两个项目直接写进简历；没有指标的项目不算完成
+- 验收：1) Text-to-SQL 50 题执行准确率 ≥60%、有效 SQL 率 ≥95%；2) Agent 10 任务成功率 ≥70%，有 trace/步数/成本；3) 两个项目都有 HTTP API、Docker 部署、评测报告；4) README + 架构图 + 2 分钟 demo + 技术博客
+- 说明：这两个项目直接写进简历；没有指标和线上地址的项目不算完成
+
+### M6（第 16 周末，D112）：面试就绪
+
+- 验收：1) 一页简历 + 6 条项目 bullet；2) 20 道 Python + 20 道 SQL 手撕；3) 80 问 LLM/RAG/Agent 八股；4) 3 个系统设计题；5) 2 轮模拟面试；6) 30 家投递表
+- 说明：面试是另一门技能，最后一周专门练；不要等“全学会”再投
 
 
-## 91 天逐日计划
+## 112 天逐日计划
 
 | 天 | 日期 | 周 | 主题 | 主任务 | 练习 | 资料 | 产出 |
 |:--|:--|:--|:--|:--|:--|:--|:--|
@@ -176,27 +183,34 @@
 | D82 | 2027-03-05 | W12 | 训练调试与采样 | 过拟合小数据；temperature/top-k | 对比不同温度的生成效果 | 本周代码 | 对比表 |
 | D83 | 2027-03-06 | W12 | 周六：整理与画图 | README、架构图、关键代码注释 | 画一张 Transformer 数据流图 | 本周代码 | 项目 README |
 | D84 | 2027-03-07 | W12 | 周日：博客 | 写《图解 Transformer：从公式到代码》 | 发布到博客/知乎/掘金 | 全部笔记 | 博客发布 |
-| D85 | 2027-03-08 | W13 | LLM 是什么 | 预训练、next token、GPT 系列演进、参数量 | 画一张 GPT 训练流程图 | Illustrated GPT-2；《大模型基础》第 1 章 | 流程图 |
-| D86 | 2027-03-09 | W13 | API 与 Prompt | chat template、常用参数、结构化输出、prompt 基础 | 用硅基流动/DeepSeek 做 3 个 prompt 实验 | 硅基流动文档；DeepSeek 文档 | 3 组实验结果 |
-| D87 | 2027-03-10 | W13 | 微调概念 | 全参微调 vs LoRA；数据格式；显存估算 | 跑通一个 LoRA demo（0.5B）或精读示例代码 | PEFT 文档；self-llm | 微调记录 |
-| D88 | 2027-03-11 | W13 | RAG | 切分、embedding、向量库、检索、引用 | 搭一个文档问答 | llm-universe；Chroma 文档 | rag.py 可用 |
-| D89 | 2027-03-12 | W13 | Agent | tool calling、ReAct 简化版、循环与终止条件 | 给助手加 2 个工具 | ReAct 论文（选）；API 文档 | agent.py |
-| D90 | 2027-03-13 | W13 | 周六：结课项目 | 整合 RAG + 工具 + 简单界面；写文档 | demo + README | 本周代码 | 项目可演示 |
-| D91 | 2027-03-14 | W13 | 复盘 + M4 | 对照 M4 标准；规划下一个 90 天 | 写结课总结与下一步路线 | 全部笔记 | M4 验收通过 |
-| D92 | 2027-03-15 | W14 | 项目立项与环境 | 明确目标：自然语言→SQL 并在 PostgreSQL 上执行；定义验收指标（执行准确率、有效 SQL 率、P95 延迟、单次成本）；用 Docker 起 PostgreSQL 并导入示例库 | 写项目 README 初稿 + 验收指标表；准备 10 条测试问题 | PostgreSQL Docker 镜像；Chinook 示例库 | 数据库可连接，10 条测试问题 |
-| D93 | 2027-03-16 | W14 | Schema 抽取与表示 | 从 information_schema 抽取表/列/类型/主外键/注释；生成紧凑 schema 描述；处理大 schema 的裁剪 | 写 schema_extractor.py，输出 JSON 与文本两种格式 | PostgreSQL information_schema；SQLGlot | schema.json + 预览 |
-| D94 | 2027-03-17 | W14 | Baseline SQL 生成 | Prompt 设计（schema + 问题 + 输出格式）；few-shot 示例选择；只读约束；生成 SQL 并执行 | 在 30 条问题上跑 baseline，记录执行准确率 | 硅基流动/DeepSeek API；SQLGlot | baseline 结果表 |
-| D95 | 2027-03-18 | W14 | 执行反馈自修复 | 捕获语法错误/执行错误/空结果；把错误信息回填给模型重写；最多重试 2 次；加 LIMIT、超时、只读账号 | 实现 repair loop，对比修复前后准确率 | PostgreSQL EXPLAIN；SQLGlot | repair 模块 + 提升数据 |
-| D96 | 2027-03-19 | W14 | Schema 检索与上下文优化 | 按问题检索相关表/列（关键词或 embedding）；只把相关 schema 放进 prompt；对比 token 成本 | 实现检索，比较全量 schema 与检索 schema 的准确率和成本 | Chroma；DIN-SQL（schema linking 部分） | 对比表 |
-| D97 | 2027-03-20 | W14 | 周六：评测与错误分析 | 测试集扩到 50 题；按错误类型分类（选错表/漏 join/聚合错/语法错）；计算执行准确率、有效 SQL 率、延迟、成本 | 写 eval.py + 错误分析报告 | BIRD 指标定义；RAGAS | 评测报告 |
-| D98 | 2027-03-21 | W14 | 周日：文档与 Demo | CLI 或 Streamlit demo；README（架构图/快速开始/指标）；技术博客 | 录 2 分钟 demo；发布博客 | Streamlit | 项目一完成 |
-| D99 | 2027-03-22 | W15 | Agent 架构设计 | 任务定义（数据分析助手：查库 + 查文档 + 计算）；工具清单；ReAct 循环；终止条件；预算（步数/token/时间） | 画架构图与状态机 | ReAct 论文；Anthropic《Building Effective Agents》 | 设计文档 |
-| D100 | 2027-03-23 | W15 | 工具层 | 工具 schema（name/description/parameters）；参数校验；超时与重试；权限（只读 SQL、文件白名单） | 实现 4 个工具：sql_query、search_docs、calculator、finish；写单测 | OpenAI Function Calling；Pydantic | tools.py + 单测 |
-| D101 | 2027-03-24 | W15 | ReAct 主循环 | Thought/Action/Observation；解析模型输出；调用工具；最大步数；错误恢复 | 不用框架手写 agent loop，跑通 3 个任务 | ReAct 论文 | agent.py |
-| D102 | 2027-03-25 | W15 | 记忆与轨迹 | 会话历史管理；工具结果截断/摘要；trace 记录（每步 token/耗时）；失败重放 | 加 trace 日志，复现一次失败并定位 | 自己的代码 | trace 文件 + 分析 |
-| D103 | 2027-03-26 | W15 | Agent 评估 | 10 个任务 golden set（含 3 个多步任务）；指标：成功率/平均步数/成本/延迟；与直接问模型对比 | 跑评测并填表 | RAGAS 或 DeepEval（选） | 评测报告 |
-| D104 | 2027-03-27 | W15 | 周六：整合 Text-to-SQL + RAG | 把 SQL Agent 作为工具接入；加文档 RAG；做“上传文档→提问→查库→回答”的完整流程 | 端到端 demo 跑通 | 项目一代码；llm-universe | 整合 demo |
-| D105 | 2027-03-28 | W15 | 周日：作品集与 M5 | README、架构图、演示视频；简历项目描述（STAR + 指标）；对照 M5 验收；制定下一个 90 天计划 | 发布作品集；写复盘 | — | M5 验收 + 作品集 |
+| D85 | 2027-03-08 | W13 | LLM API 工程化 | OpenAI 兼容 API、chat template、流式输出(SSE)、重试/超时、token 计数与成本核算 | 写一个流式 CLI 聊天，记录每次请求的 token、耗时、费用 | 硅基流动；DeepSeek 开放平台；OpenAI API 参考 | stream_chat.py + 成本日志 |
+| D86 | 2027-03-09 | W13 | Prompt 工程与结构化输出 | JSON Schema、Function Calling、few-shot、CoT、结构化抽取；Prompt 注入初识 | 做一个信息抽取服务：输入文本，输出严格 JSON；写 10 条测试 | Anthropic Prompt Engineering；OpenAI Function Calling；Pydantic | extract.py + 10 条测试 |
+| D87 | 2027-03-10 | W13 | RAG 生产化（上） | 切分策略（固定/语义/父子）、embedding 选型、BM25+向量混合检索、metadata 过滤 | 对 docs/ 建混合索引，测 Recall@5，和纯向量检索对比 | llm-universe；Chroma；rank_bm25；pgvector | retriever.py + 对比表 |
+| D88 | 2027-03-11 | W13 | RAG 生产化（下） | Rerank、query rewrite、引用与上下文拼装；RAGAS / LLM-as-judge 评测 | 做 30 条 QA 评测集，比较 baseline / +混合检索 / +rerank | RAGAS；RAG 论文；DeepEval | eval 报告 + 错误分析 |
+| D89 | 2027-03-12 | W13 | FastAPI 服务化 | async 路由、Pydantic 请求/响应、SSE 流式、异常处理、日志、鉴权与限流 | 把 RAG 封装成 /chat 和 /search，自动生成 OpenAPI 文档 | FastAPI 官方文档；Pydantic | app.py + /docs 可访问 |
+| D90 | 2027-03-13 | W13 | 安全、缓存与可观测 | Prompt 注入与越权、PII、内容审核、Redis 缓存、Langfuse 追踪、成本/延迟指标 | 给服务加输入护栏、语义缓存、trace 和成本看板 | Langfuse；Redis 文档；OWASP LLM Top 10 | guard.py + trace 截图 |
+| D91 | 2027-03-14 | W13 | Docker 部署与 CI | Dockerfile、docker-compose（API+pgvector+Redis）、环境变量、健康检查、GitHub Actions | 一条命令本地起全套服务；CI 跑 lint + pytest | Docker Get Started；GitHub Actions | docker-compose.yml + CI 绿 |
+| D92 | 2027-03-15 | W14 | 项目立项 + 评测集 | 明确目标与指标（执行准确率/有效 SQL 率/P95/单次成本）；Docker 起 PostgreSQL + Chinook；建 50 题评测集 | 写 README 初稿 + 指标表；先准备 10 条问题跑通 | PostgreSQL Docker 镜像；Chinook；BIRD 指标 | eval/questions.jsonl（50 题） |
+| D93 | 2027-03-16 | W14 | Schema 抽取与检索 | 从 information_schema 抽取表/列/类型/主外键；生成紧凑 schema；schema linking/检索 | 写 schema_extractor.py，输出 JSON 与文本；实现按问题选 3-5 张表 | PostgreSQL information_schema；SQLGlot | schema.json + schema_retriever.py |
+| D94 | 2027-03-17 | W14 | Baseline SQL + 安全 | Prompt 设计、few-shot 示例选择；只读账号、LIMIT、5s 超时、SQL 安全校验 | 跑 30 题 baseline，记录有效 SQL 率与执行准确率 | SQLGlot；硅基流动/DeepSeek API | baseline 结果表 + guard.py |
+| D95 | 2027-03-18 | W14 | 执行反馈自修复 | 捕获语法/执行/空结果错误；错误信息回填重写；最多 2 次；对比修复前后 | 实现 repair loop，统计提升幅度与典型错误 | PostgreSQL EXPLAIN；SQLGlot | repair.py + 提升数据 |
+| D96 | 2027-03-19 | W14 | FastAPI 服务化 |  /query、/health、流式返回、鉴权、限流、请求校验、错误码 | 把 Text-to-SQL 封装成 HTTP 服务，写 5 个接口测试 | FastAPI；Pydantic | app.py + OpenAPI |
+| D97 | 2027-03-20 | W14 | 周六：评测、压测与错误分析 | 50 题评测；按选错表/漏 join/聚合错/语法错分类；locust 压测 P95 | 写 eval.py + 压测脚本 + 错误分析报告 | BIRD 指标；RAGAS；Locust | report.md + 压测曲线 |
+| D98 | 2027-03-21 | W14 | 周日：部署与作品集 | Docker Compose、Langfuse/日志、README、架构图、2 分钟 demo、技术博客；部署到可访问地址 | 录 demo；发布博客；把线上地址写进简历 | Docker；Langfuse | 项目一上线 + 博客 |
+| D99 | 2027-03-22 | W15 | Agent 架构与工具层 | 任务定义（查库+查文档+计算）；工具清单；ReAct 状态机；步数/token/时间预算；Pydantic 校验 | 画架构图与状态机；实现 sql_query/search_docs/calculator/finish 四个工具 | ReAct 论文；Anthropic Building Effective Agents；Pydantic | 设计文档 + tools.py |
+| D100 | 2027-03-23 | W15 | 手写 ReAct 主循环 | Thought/Action/Observation；解析模型输出；调用工具；最大步数；错误恢复；循环检测 | 不用框架手写 agent loop，跑通 3 个任务（含 1 个多步） | ReAct 论文；OpenAI Function Calling | agent.py + 3 条 trace |
+| D101 | 2027-03-24 | W15 | 记忆、Trace 与回放 | 会话历史管理；工具结果截断/摘要；trace JSONL；失败重放 | 加 trace 日志，复现一次失败并定位；实现 replay | 自己的代码；Langfuse | trace 文件 + 复盘 |
+| D102 | 2027-03-25 | W15 | MCP 工具化 | MCP 协议；把 sql_query/search_docs 暴露为 MCP 工具；写 server + client | 实现 MCP server，并用 client 调用成功 | Model Context Protocol | mcp_server.py + 调用截图 |
+| D103 | 2027-03-26 | W15 | Agent 评估与护栏 | 10 任务 golden set（含多步/歧义/越权）；成功率/步数/成本/延迟；与直接问模型对比；输入输出护栏 | 跑评测并填表；补 5 个安全测试 | RAGAS / DeepEval；OWASP LLM Top 10 | 评测报告 + 安全测试 |
+| D104 | 2027-03-27 | W15 | 周六：服务化与部署 | FastAPI /agent、SSE、鉴权、限流、Docker、健康检查、日志 | 把 Agent 封装成服务并部署；用 curl 和前端各测一次 | FastAPI；Docker | 线上 Agent API |
+| D105 | 2027-03-28 | W15 | 周日：整合与 M5 | 整合 Text-to-SQL + RAG；端到端“上传文档→提问→查库→回答”；README/架构图/视频/博客；对照 M5 | 录 2 分钟 demo；发布作品集；写复盘 | — | M5 验收 + 作品集 |
+| D106 | 2027-03-29 | W16 | 简历与项目叙事 | DB→LLM 应用转型叙事；STAR；把两个项目写成可追问的 6 条 bullet；一页版 + 详细版 | 写两版简历；找 3 个朋友挑刺；准备 1 分钟/3 分钟自我介绍 | 自己的项目；STAR 模板 | 简历 v1 + 项目 bullet |
+| D107 | 2027-03-30 | W16 | Python 手撕 | 数组、哈希、双指针、栈、队列、BFS/DFS、二分、堆；时间/空间复杂度 | 20 道 LeetCode（Easy 12 + Medium 8），每题写思路和复杂度 | LeetCode 中国；Hello 算法 | 20 题代码 + 错题本 |
+| D108 | 2027-03-31 | W16 | SQL 手撕 | JOIN、GROUP BY/HAVING、窗口函数、子查询、去重、TopN | 20 道 SQL 题（含 5 道窗口函数），在 PostgreSQL 上验证 | LeetCode 数据库题库；PostgreSQL 文档 | 20 条 SQL + 结果 |
+| D109 | 2027-04-01 | W16 | LLM 八股 | tokenizer、attention、KV cache、位置编码、RAG、Agent、LoRA、评估、成本、安全 | 整理 80 问答案；每个答案控制在 3 句话内；录音自述 | 《大模型基础》；Attention 论文；本项目笔记 | 80 问答案卡 |
+| D110 | 2027-04-02 | W16 | 系统设计 | 设计 RAG 问答、Agent 平台、Text-to-SQL 三个题：容量、存储、检索、缓存、限流、评测、成本 | 每个题画一张架构图，写 5 个关键取舍 | System Design Primer；小林 coding | 3 张架构图 + 取舍清单 |
+| D111 | 2027-04-03 | W16 | 模拟面试 | 项目深挖 + 八股 + 手撕 + 反问；控制 45 分钟；录音复盘 | 找朋友/社区做 2 轮模拟；列出 10 个答不好的问题 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
+| D112 | 2027-04-04 | W16 | 投递与复盘 | 30 家目标公司清单（AI 应用/数据智能/企业服务）；内推；跟进表；30 天补强计划 | 投 10 家试水；记录回复率；按 JD 反推补强 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
 
 ## 资料清单
 
@@ -270,10 +284,30 @@
 | 文档 | [Anthropic: Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) | https://www.anthropic.com/research/building-effective-agents | Agent 设计模式与反模式 | W15 | 必读 |
 | 文档 | [OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling) | https://platform.openai.com/docs/guides/function-calling | 工具 schema 与调用格式 | W15 | 必读 |
 | 文档 | [Pydantic 文档](https://docs.pydantic.dev/latest/) | https://docs.pydantic.dev/latest/ | 工具参数校验 | W15 | 参考 |
+| 文档 | [FastAPI 官方文档](https://fastapi.tiangolo.com/) | https://fastapi.tiangolo.com/ | W13-W15 服务化主线 | W13-W15 | 必学 |
+| 文档 | [Docker Get Started](https://docs.docker.com/get-started/) | https://docs.docker.com/get-started/ | W13-W14 容器化部署 | W13-W14 | 必学 |
+| 代码 | [pgvector](https://github.com/pgvector/pgvector) | https://github.com/pgvector/pgvector | PostgreSQL 向量检索 | W13-W14 | 必学 |
+| 文档 | [LangGraph 文档](https://langchain-ai.github.io/langgraph/) | https://langchain-ai.github.io/langgraph/ | Agent 编排对照，面试常问 | W15 | 选读 |
+| 文档 | [Model Context Protocol](https://modelcontextprotocol.io/) | https://modelcontextprotocol.io/ | MCP 工具协议 | W15 | 必学 |
+| 文档 | [Langfuse](https://langfuse.com/docs) | https://langfuse.com/docs | LLM 可观测/trace/成本 | W13-W15 | 必学 |
+| 代码 | [rank_bm25](https://github.com/dorianbrown/rank_bm25) | https://github.com/dorianbrown/rank_bm25 | 混合检索 BM25 基线 | W13 | 参考 |
+| 文档 | [Anthropic Prompt Engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) | https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview | Prompt 工程系统化 | W13 | 必读 |
+| 文档 | [OpenAI Prompt Engineering](https://platform.openai.com/docs/guides/prompt-engineering) | https://platform.openai.com/docs/guides/prompt-engineering | Prompt 工程对照 | W13 | 选读 |
+| 文档 | [Redis 文档](https://redis.io/docs/latest/) | https://redis.io/docs/latest/ | 缓存/限流 | W13 | 参考 |
+| 工具 | [Locust](https://locust.io/) | https://locust.io/ | W14 压测 | W14 | 参考 |
+| 文档 | [GitHub Actions](https://docs.github.com/en/actions) | https://docs.github.com/en/actions | CI/CD | W13 | 参考 |
+| 代码 | [DeepEval](https://docs.confident-ai.com/) | https://docs.confident-ai.com/ | Agent/RAG 评测 | W15 | 选学 |
+| 文档 | [LlamaIndex](https://docs.llamaindex.ai/) | https://docs.llamaindex.ai/ | RAG 框架对照 | W13 | 选读 |
+| 题库 | [LeetCode 中国](https://leetcode.cn/) | https://leetcode.cn/ | W16 手撕代码 | W16 | 必做 |
+| 书籍 | [Hello 算法](https://www.hello-algo.com/) | https://www.hello-algo.com/ | 数据结构与算法速查 | W16 | 必读 |
+| 文档 | [System Design Primer](https://github.com/donnemartin/system-design-primer) | https://github.com/donnemartin/system-design-primer | 系统设计 | W16 | 必读 |
+| 文档 | [小林 coding](https://xiaolincoding.com/) | https://xiaolincoding.com/ | 后端/网络/数据库八股 | W16 | 选读 |
+| 文档 | [vLLM 文档](https://docs.vllm.ai/) | https://docs.vllm.ai/ | 推理服务与部署选型 | W15 | 选读 |
+| 工具 | [Ollama](https://ollama.com/) | https://ollama.com/ | 本地模型快速起服务 | W13 | 参考 |
 
 ## 说明
 
 - 第 8 周是缓冲周，正好覆盖除夕到初二：只复习，不讲新内容。
 - 如果你某周实际用时超过计划 30%，不要赶进度，顺延一周，总周期可拉长到 16-17 周。
 - 每周末的产出必须能运行；跑不起来就先修，不要进入下一周。
-- 学完这 105 天，再进入 LLM 工程 / AI Infra 方向；不要提前跳。
+- 学完这 112 天，再进入 LLM 工程 / AI Infra 方向；不要提前跳。

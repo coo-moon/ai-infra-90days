@@ -85,6 +85,15 @@ docker run -d --name chinook-pg \
 
 **通过线：80 分。A4、A5 任一为 0 则整体不通过。**
 
+## 4.1 求职版新增必做项（不计入 100 分，但缺失则项目不合格）
+
+- **HTTP 服务**：FastAPI 提供 `POST /query`、`GET /health`，请求/响应用 Pydantic 校验；`/query` 支持 SSE 流式返回生成的 SQL 与结果摘要。
+- **容器化**：`docker-compose.yml` 一条命令起 `api + postgres`；只读账号、环境变量注入密码，不硬编码。
+- **可观测**：每次请求记录 `request_id`、生成的 SQL、重试次数、执行耗时、token、成本；接入 Langfuse 或结构化日志。
+- **压测**：用 Locust 跑 20 并发，报告 P50/P95 延迟和错误率。
+- **部署**：部署到一台可访问的云主机/内网地址，README 写清访问方式（截图或录屏即可）。
+
+
 ## 5. 测试用例表
 
 | ID | 类型 | 输入/操作 | 预期 |
@@ -114,6 +123,13 @@ docker run -d --name chinook-pg \
 | T23 | 评测 | 跑 50 题 | 输出总体/分类准确率，可复现 |
 | T24 | Demo | `streamlit run app.py` | 能输入问题并展示 SQL/结果 |
 | T25 | 测试 | `pytest -q` | 全部通过 |
+| T26 | API | `POST /query {"question":"..."}` | 200，返回 sql/result/retry_count/cost |
+| T27 | API | 缺少 question 字段 | 422，错误信息清晰 |
+| T28 | API | `GET /health` | 200，`{"status":"ok"}` |
+| T29 | 流式 | `POST /query` 带 `stream=true` | SSE 逐段返回，最终有结束事件 |
+| T30 | 部署 | `docker compose up` | api 与 postgres 都健康，一条命令可查 |
+| T31 | 观测 | 跑 3 次请求 | 日志/trace 有 request_id、token、耗时、成本 |
+| T32 | 压测 | 20 并发 60 秒 | P95 < 5s，错误率 <1%，报告落盘 |
 
 ## 6. 提交物
 
