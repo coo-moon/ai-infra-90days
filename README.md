@@ -47,7 +47,7 @@
 |:--|:--|:--|:--|:--|
 | 第 1 月 | W1-W4（Python + 数学） | [Python 卷](assignments/month1/exam-a-python.md) · [数学卷](assignments/month1/exam-b-math.md) | [命令行单词本 v2](assignments/month1/project-cli-wordbook.md) | 两卷均 ≥80；项目 ≥80 |
 | 第 2 月 | W5-W8（ML + 神经网络） | [机器学习卷](assignments/month2/exam-a-ml.md) · [神经网络卷](assignments/month2/exam-b-nn.md) | [泰坦尼克端到端 ML Pipeline](assignments/month2/project-titanic.md) | 两卷均 ≥80；项目 ≥80 |
-| 第 3 月 | W9-W13（PyTorch + Transformer + LLM） | [深度学习卷](assignments/month3/exam-a-dl-pytorch.md) · [Transformer/LLM 卷](assignments/month3/exam-b-transformer-llm.md) | [mini Transformer + RAG](assignments/month3/project-mini-transformer-rag.md) | 两卷均 ≥80；项目 ≥80 |
+| 第 3 月 | W9-W13（PyTorch + Transformer + LLM） | [深度学习卷](assignments/month3/exam-a-dl-pytorch.md) · [Transformer/LLM 卷](assignments/month3/exam-b-transformer-llm.md) · [LLM 工程化卷](assignments/month3/exam-c-llm-engineering.md) | [mini Transformer + RAG](assignments/month3/project-mini-transformer-rag.md) | 三卷均 ≥80；项目 ≥80 |
 | 项目周 | W14-W15 | — | [Text-to-SQL Agent](assignments/final/project-text2sql-agent.md) · [Agent 系统](assignments/final/project-agent-system.md) | 两项均 ≥80 + 服务化必做项 |
 | 面试周 | W16 | [面试题库 80 问 + 3 个系统设计](assignments/final/interview-prep.md) | 简历 + 投递表 + 2 轮模拟 | 见题库评分表 |
 

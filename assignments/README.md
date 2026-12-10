@@ -9,7 +9,7 @@
 |:--|:--|:--|:--|:--|
 | 第 1 月 | W1-W4 | [Python](month1/exam-a-python.md) / [数学](month1/exam-b-math.md) | [命令行单词本](month1/project-cli-wordbook.md) | [Python 答案](month1/answers/exam-a-python-answers.md) / [数学答案](month1/answers/exam-b-math-answers.md) |
 | 第 2 月 | W5-W8 | [机器学习](month2/exam-a-ml.md) / [神经网络](month2/exam-b-nn.md) | [泰坦尼克 Pipeline](month2/project-titanic.md) | [ML 答案](month2/answers/exam-a-ml-answers.md) / [NN 答案](month2/answers/exam-b-nn-answers.md) |
-| 第 3 月 | W9-W13 | [深度学习](month3/exam-a-dl-pytorch.md) / [Transformer/LLM](month3/exam-b-transformer-llm.md) | [mini Transformer + RAG](month3/project-mini-transformer-rag.md) | [DL 答案](month3/answers/exam-a-dl-pytorch-answers.md) / [LLM 答案](month3/answers/exam-b-transformer-llm-answers.md) |
+| 第 3 月 | W9-W13 | [深度学习](month3/exam-a-dl-pytorch.md) / [Transformer/LLM](month3/exam-b-transformer-llm.md) / [LLM 工程化](month3/exam-c-llm-engineering.md) | [mini Transformer + RAG](month3/project-mini-transformer-rag.md) | [DL 答案](month3/answers/exam-a-dl-pytorch-answers.md) / [LLM 答案](month3/answers/exam-b-transformer-llm-answers.md) / [工程化答案](month3/answers/exam-c-llm-engineering-answers.md) |
 | 项目周 | W14-W15 | — | [Text-to-SQL Agent](final/project-text2sql-agent.md) / [ReAct Agent](final/project-agent-system.md) | — |
 | 面试周 | W16 | [面试题库 80 问 + 3 个系统设计](final/interview-prep.md) | 简历、投递表、2 轮模拟面试 | — |
 
