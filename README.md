@@ -1,8 +1,8 @@
-# AI Infra 转型：112 天 AI 基础 + LLM 应用求职计划
+# AI Infra 转型：119 天 AI 基础 + LLM 应用求职计划
 
 > 面向 **数据库内核工程师（TP / OLAP）转 LLM 应用开发** 的从零路线。
-> 计划表排期：2026-12-14 → 2027-04-04，工作日 1.5h、周末 4h，合计约 250h。
-> **实际执行：2026-12-07 已开始，比表内日期提前 7 天；按实际进度，112 天在 2027-03-28 走完。**
+> 计划表排期：2026-12-14 → 2027-04-11，工作日 1.5h、周末 4h，合计约 250h。
+> **实际执行：2026-12-07 已开始，比表内日期提前 7 天；按实际进度，119 天在 2027-04-04 走完。**
 > 目标不是“会调 API”，而是能独立交付 **可部署、可评测、可观测** 的 RAG / Agent 服务，并能在面试中讲清楚取舍。
 
 ## 先回答：学这些够不够？
@@ -19,7 +19,7 @@
 | 可观测 / 成本 / 缓存 | **缺** | 补在 W13（Langfuse/Redis/成本台账） |
 | RAG/Agent 评估 | 只有零散提及 | 补成固定评测集 + 指标 + 错误分析 |
 | 安全（注入/越权/PII） | **缺** | 补在 W13 + 两个项目验收 |
-| 面试（手撕/八股/系统设计） | **缺** | 新增 W16 面试冲刺 |
+| 面试（手撕/八股/系统设计） | **缺** | 新增 W16 面试冲刺 + W17 Agent 面试准备 |
 | 微调 | 只到 LoRA 概念 | 保留概念 + 跑通 demo；不深入，面试够用 |
 | K8s / 大规模训练 / CUDA | 无 | 不在本期，入职后补 |
 
@@ -29,17 +29,17 @@
 
 - 按实际 12/07 开始，到 **2027-03-10（3 个月）** 正好走到 W13 结束/W14 开头：有地基 + 一个可部署的 RAG 服务，但还没有两个完整项目。
 - 建议的投递节奏：**W14 结束（3/14）先投第一批**（带着 RAG 服务 + Text-to-SQL 服务），W15 继续做 Agent，边投边补。
-- 按实际进度，112 天在 **2027-03-28** 走完（表内排期 4/4 是参考）。如果每天能加到 2.5-3h，可以把 W14-W16 压到 2 周，但不要压缩 W1-W12 的地基。
+- 按实际进度，119 天在 **2027-04-04** 走完（表内排期 4/11 是参考）。如果每天能加到 2.5-3h，可以把 W14-W17 压到 3 周，但不要压缩 W1-W12 的地基。
 
 ## 仓库导航
 
 | 内容 | 位置 |
 |:--|:--|
 | 计划正文（本页） | `README.md` |
-| 每日计划表（可筛选/打卡） | [`docs/AI基础与项目112天计划.xlsx`](docs/AI基础与项目112天计划.xlsx) |
+| 每日计划表（可筛选/打卡） | [`docs/AI基础与项目119天计划.xlsx`](docs/AI基础与项目119天计划.xlsx) |
 | 计划 Markdown 备份 | [`docs/plan.md`](docs/plan.md) |
 | 每月大作业与试卷 | [`assignments/`](assignments/) |
-| 面试题库与系统设计 | [`assignments/final/interview-prep.md`](assignments/final/interview-prep.md) |
+| 面试题库与系统设计 | [`assignments/final/interview-prep.md`](assignments/final/interview-prep.md) · [`assignments/final/agent-interview-qa.md`](assignments/final/agent-interview-qa.md) |
 | 日常练习代码 | `Python/`、`work/` |
 
 ## 每月大作业
@@ -50,7 +50,7 @@
 | 第 2 月 | W5-W8（ML + 神经网络） | [机器学习卷](assignments/month2/exam-a-ml.md) · [神经网络卷](assignments/month2/exam-b-nn.md) | [泰坦尼克端到端 ML Pipeline](assignments/month2/project-titanic.md) | 两卷均 ≥80；项目 ≥80 |
 | 第 3 月 | W9-W13（PyTorch + Transformer + LLM） | [深度学习卷](assignments/month3/exam-a-dl-pytorch.md) · [Transformer/LLM 卷](assignments/month3/exam-b-transformer-llm.md) · [LLM 工程化卷](assignments/month3/exam-c-llm-engineering.md) | [mini Transformer + RAG](assignments/month3/project-mini-transformer-rag.md) | 三卷均 ≥80；项目 ≥80 |
 | 项目周 | W14-W15 | — | [Text-to-SQL Agent](assignments/final/project-text2sql-agent.md) · [Agent 系统](assignments/final/project-agent-system.md) | 两项均 ≥80 + 服务化必做项 |
-| 面试周 | W16 | [面试题库 80 问 + 3 个系统设计](assignments/final/interview-prep.md) | 简历 + 投递表 + 2 轮模拟 | 见题库评分表 |
+| 面试周 | W16-W17 | [基础题库 80 问](assignments/final/interview-prep.md) · [Agent 专项 62 问](assignments/final/agent-interview-qa.md) | 简历 + 投递表 + 4 轮模拟 | 见题库评分表 |
 
 > 考卷满分 100，题目多、单题分值小，覆盖当月的全部知识点；答案在 `answers/` 目录，建议做完再对。
 > 项目作业都附有 **验收标准 + 测试用例表 + 评分 rubric**；W14/W15 还有“服务化必做项”（FastAPI / Docker / 可观测 / 部署）。
@@ -70,12 +70,12 @@
 
 ## 怎么用这个仓库
 
-1. 每周日晚上看 `docs/AI基础与项目112天计划.xlsx` 的下一周任务，标好每天的时间块。
+1. 每周日晚上看 `docs/AI基础与项目119天计划.xlsx` 的下一周任务，标好每天的时间块。
 2. 每天在 `work/Dxx/` 下写代码，当天 commit 一次。
 3. 每 4 周做一次大作业：先闭卷做试卷，再对答案；项目按 `project-*.md` 的验收表逐项打勾。
 4. 考卷低于 80 分不要进入下个月，先把错题所在的知识点重学一遍。
 5. W13 起每周末把服务部署一次，保证“随时能演示”。
-6. W14 结束就开始投第一批，不要等 W16 学完。
+6. W14 结束就开始投第一批，不要等 W17 学完。
 
 ## 学习原则
 
@@ -90,20 +90,22 @@
 
 # 计划正文
 
-## AI 基础 + 项目实战 112 天学习计划（LLM 应用求职版）
+# AI 基础 + 项目实战 119 天学习计划（LLM 应用求职版）
 
-> 2026-12-14 → 2027-04-04｜工作日 1.5h、周末 4h，合计约 250h｜Python 零基础、AI 零基础适用
-> 实际执行：2026-12-07 开始（比表内日期提前 7 天），按实际进度 2027-03-28 走完。
+> 2026-12-14 → 2027-04-11｜工作日 1.5h、周末 4h，合计约 265h｜Python 零基础、AI 零基础适用
 
-### 这份计划怎么排的
+> 实际执行：2026-12-07 开始（比表内日期提前 7 天），按实际进度 2027-04-04 走完。
+
+## 这份计划怎么排的
 
 - **节奏**：每周只推进一个主题；每个概念都配练习；第 8 周整周复习 + 春节休息
 - **顺序**：Python → 数据工具 → 数学 → 机器学习 → 深度学习 → Transformer → LLM 应用工程化 → 服务化项目 → 面试冲刺
 - **门槛**：假设你 Python 零基础、AI 零基础；不要求 C++，不要求 GPU
 - **产出**：每周一个可运行的小项目；6 个里程碑；结课有 3 个可展示作品
+- **面试题库**：W16 用《interview-prep.md》80 问；W17 用《Agent 面试题库.md》62 问 + 3 个系统设计
 - **不在本期**：AI Infra、分布式训练、CUDA、大模型预训练——放在下一个阶段；本期目标是 LLM 应用开发求职
 
-### 阶段总览
+## 六个阶段
 
 | 阶段 | 主题 | 核心内容 |
 |:--|:--|:--|
@@ -111,9 +113,9 @@
 | 第 2 月（W5-W8） | 机器学习 + 神经网络 + 缓冲 | 线性/逻辑回归、评估、经典 ML、泰坦尼克项目、numpy 手写 MLP、春节复习 |
 | 第 3 月（W9-W13） | PyTorch + Transformer + LLM 应用 | PyTorch、CNN/迁移学习、Attention 论文精读、mini Transformer、RAG 服务化与评测 |
 | 项目周（W14-W15） | 两个可展示的服务化项目 | Text-to-SQL Agent 服务；手写 ReAct + MCP Agent 服务；评测、部署与作品集 |
-| 第 16 周（W16） | 面试冲刺 | 简历叙事、Python/SQL 手撕、LLM 八股、系统设计、模拟面试、投递 |
+| 第 16-17 周（W16-W17） | 面试冲刺 | 简历叙事、Python/SQL 手撕、LLM 八股、系统设计、模拟面试、Agent 专项、投递 |
 
-### 16 周总览
+## 17 周总览
 
 | 周 | 主题 | 学完能做什么 | 课程/书 | 博客/论文 | 练习 | 周末产出 |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -132,9 +134,19 @@
 | W13 | LLM 应用工程化 | 能把 RAG 做成可部署、可评测、可观测的服务 | FastAPI / RAGAS / Langfuse | RAG / Prompt 工程 | RAG 服务 + 评测报告 | 可部署的 RAG API |
 | W14 | 项目一：Text-to-SQL Agent（服务化） | 能独立完成 schema 抽取、SQL 生成、自修复、评测与部署 | PostgreSQL / DIN-SQL / FastAPI | DIN-SQL / BIRD 指标 | 50 题评测 + 压测 | 可访问的 SQL Agent 服务 |
 | W15 | 项目二：Agent 系统（服务化 + MCP） | 能手写 ReAct、工具层、MCP、trace、评测与部署 | ReAct / MCP / Langfuse | ReAct / Building Effective Agents | 10 任务 golden set | 可访问的 Agent 服务 |
-| W16 | 面试冲刺 | 能投递并应对 LLM 应用开发面试 | LeetCode / 系统设计 / 八股 | — | 20 代码 + 20 SQL + 80 八股 | 简历 + 投递表 + 模拟面试 |
+| W16 | 面试冲刺：简历/手撕/基础八股 | 能投递并应对 LLM 应用开发面试 | LeetCode / 系统设计 / 八股 | — | 20 代码 + 20 SQL + 80 八股 | 简历 + 投递表 + 2 轮模拟 |
+| W17 | Agent 面试准备周 | 能应对 Agent 开发岗的项目深挖、RAG/Agent 八股、系统设计与模拟面试 | Agent 面试题库 / 两个项目 | — | 62 问 Agent 专项 + 2 个系统设计 + 2 轮模拟 | 项目叙事 + 2 张架构图 + 2 份复盘 + 投递表 |
 
-### 每日时间模板
+## W17 Agent 面试准备周：技能与面经总结
+
+**技能地图**：Python 后端（FastAPI/异步/Pydantic/测试）→ LLM API/Prompt（结构化输出、JSON Schema、function calling）→ RAG（切分、混合召回、rerank、query rewrite、引用、评测）→ Agent（ReAct、workflow vs agent、工具注册/路由、记忆、状态/检查点、预算、fallback、HITL、MCP、多 Agent 边界）→ 评测/观测（golden set、任务成功率、工具成功率、步数、P95、token、trace、A/B、灰度）→ 工程化/安全（并发、限流、缓存、幂等、可恢复、多租户、权限、沙箱、prompt injection、审计）→ 模型基础（LoRA/SFT/DPO、vLLM、量化）。
+
+**面经反馈**：① 题目不比后端八股深，但项目会被追着打，必须讲指标、失败和取舍；② RAG 高频是切分、多路召回、向量库选型、幻觉、RAG vs 微调、评测；③ “微调原理 + 动手微调 + 部署”最容易被问穿；④ Agent 面追问记忆、function call、任务拆分、text2sql、query 改写、replan；⑤ 2026 新考点：Harness/编排、长任务延迟、工具可靠性、上下文压缩、结构化评分、路径震荡、工具检索、Trace、幂等/可恢复、Coding Agent 并发。
+
+**题库**：`Agent面试题库.md`（62 问 + 3 个系统设计 + 5 个反问），仓库镜像 `assignments/final/agent-interview-qa.md`。
+
+
+## 每日时间模板
 
 | 时间段 | 时长 | 内容 |
 |:--|:--|:--|
@@ -144,7 +156,7 @@
 | 周日 09:00-13:00 | 4h | 1h 复盘/自测 → 2h 项目收尾 → 1h 博客/论文 |
 | 周日晚上 | 30min | 列下周计划，检查资料是否齐全 |
 
-### 学习方法
+## 学习方法
 
 - **先跑通，再理解**：任何代码先照着敲一遍跑通，再回头逐行理解；不要一上来死磕公式。
 - **用自己的话复述**：每学一个概念，合上资料写 3 句话解释它；写不出来 = 没学会。
@@ -155,40 +167,40 @@
 - **不囤资料**：每周只用当周指定的 2-3 个资料；收藏夹里再多也不看。
 - **产出驱动**：每周必须有一个能运行/能展示的东西，否则这周不算完成。
 
-### 里程碑与验收
+## 里程碑与验收
 
-#### M1（第 6 周末，D42）：Python + 数学 + 机器学习基础
+### M1（第 6 周末，D42）：Python + 数学 + 机器学习基础
 
 - 验收：1) 不查资料写出 100 行以内的 Python 小工具；2) 手写线性/逻辑回归并解释梯度下降；3) 独立完成泰坦尼克项目（EDA/特征/模型/评估）；4) 能解释过拟合、偏差方差、Precision/Recall
 - 说明：不达标不要进入深度学习，先补 W1-W6
 
-#### M2（第 10 周末，D70）：深度学习 + PyTorch
+### M2（第 10 周末，D70）：深度学习 + PyTorch
 
 - 验收：1) 手推两层 MLP 反向传播；2) PyTorch 完成 MNIST MLP/CNN，测试准确率 >97%/98%；3) 完成图像分类项目报告；4) 能解释优化器/BN/Dropout 的作用
 - 说明：这是从“会调包”到“懂原理”的分水岭
 
-#### M3（第 11 周末，D77）：Transformer 原理
+### M3（第 11 周末，D77）：Transformer 原理
 
 - 验收：1) 手写 scaled dot-product + multi-head attention 并通过数值测试；2) 逐段讲清 Attention 论文；3) 画出架构图并解释每个模块；4) 一页纸公式 + 图解笔记
 - 说明：Transformer 是后面所有 LLM 工作的地基
 
-#### M4（第 13 周末，D91）：可部署的 RAG 服务
+### M4（第 13 周末，D91）：可部署的 RAG 服务
 
 - 验收：1) FastAPI /chat 流式接口可用；2) 混合检索 + rerank，在 30 条 QA 上 Recall@5 ≥0.80；3) Docker Compose 一条命令起服务；4) Langfuse 有 trace 与成本数据
 - 说明：这一步把你从会写脚本变成能交付服务
 
-#### M5（第 15 周末，D105）：两个可展示的服务化项目
+### M5（第 15 周末，D105）：两个可展示的服务化项目
 
 - 验收：1) Text-to-SQL 50 题执行准确率 ≥60%、有效 SQL 率 ≥95%；2) Agent 10 任务成功率 ≥70%，有 trace/步数/成本；3) 两个项目都有 HTTP API、Docker 部署、评测报告；4) README + 架构图 + 2 分钟 demo + 技术博客
 - 说明：这两个项目直接写进简历；没有指标和线上地址的项目不算完成
 
-#### M6（第 16 周末，D112）：面试就绪
+### M6（第 17 周末，D119）：面试就绪
 
-- 验收：1) 一页简历 + 6 条项目 bullet；2) 20 道 Python + 20 道 SQL 手撕；3) 80 问 LLM/RAG/Agent 八股；4) 3 个系统设计题；5) 2 轮模拟面试；6) 30 家投递表
-- 说明：面试是另一门技能，最后一周专门练；不要等“全学会”再投
+- 验收：1) 一页简历 + 6 条项目 bullet；2) 20 道 Python + 20 道 SQL 手撕；3) 80 问基础八股 + 62 问 Agent 专项；4) 3 个系统设计题；5) 4 轮模拟面试（W16 2 轮 + W17 2 轮）；6) 30 家投递表
+- 说明：面试是另一门技能；W16 练基础面试，W17 专门练 Agent 岗位；不要等“全学会”再投
 
 
-### 112 天逐日计划
+## 119 天逐日计划
 
 | 天 | 日期 | 周 | 主题 | 主任务 | 练习 | 资料 | 产出 |
 |:--|:--|:--|:--|:--|:--|:--|:--|
@@ -303,9 +315,16 @@
 | D109 | 2027-04-01 | W16 | LLM 八股 | tokenizer、attention、KV cache、位置编码、RAG、Agent、LoRA、评估、成本、安全 | 整理 80 问答案；每个答案控制在 3 句话内；录音自述 | 《大模型基础》；Attention 论文；本项目笔记 | 80 问答案卡 |
 | D110 | 2027-04-02 | W16 | 系统设计 | 设计 RAG 问答、Agent 平台、Text-to-SQL 三个题：容量、存储、检索、缓存、限流、评测、成本 | 每个题画一张架构图，写 5 个关键取舍 | System Design Primer；小林 coding | 3 张架构图 + 取舍清单 |
 | D111 | 2027-04-03 | W16 | 模拟面试 | 项目深挖 + 八股 + 手撕 + 反问；控制 45 分钟；录音复盘 | 找朋友/社区做 2 轮模拟；列出 10 个答不好的问题 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
-| D112 | 2027-04-04 | W16 | 投递与复盘 | 30 家目标公司清单（AI 应用/数据智能/企业服务）；内推；跟进表；30 天补强计划 | 投 10 家试水；记录回复率；按 JD 反推补强 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
+| D112 | 2027-04-04 | W16 | 试水投递与复盘 | 30 家目标公司清单（AI 应用/数据智能/企业服务）；内推；跟进表；30 天补强计划 | 投 10 家试水；记录回复率；按 JD 反推补强 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
+| D113 | 2027-04-05 | W17 | Agent 岗位全景与项目叙事 | 对照 Agent JD 过一遍技能地图：LLM API/Prompt、RAG、工具调用、记忆、状态/检查点、预算、评测、Trace、MCP、部署；把 Text-to-SQL 与 ReAct 两个项目各写成 6 条 STAR bullet；准备 1 分钟/3 分钟自我介绍 | 录音 3 分钟；找朋友挑刺；把“为什么从 DB 转 LLM 应用”压成 3 句话 | Agent 面试题库；自己的项目 | 项目叙事 v2 + 录音 |
+| D114 | 2027-04-06 | W17 | RAG 深挖：从切分到评测 | 切分（固定/语义/父子）、hybrid retrieval、query rewrite、rerank、引用、权限、RAGAS/LLM-judge；用项目评测报告准备 10 个追问 | 画一张 RAG 数据流；每个环节说 1 个失败案例 + 1 个指标 | Agent 面试题库；自己的 RAG 评测报告 | RAG 追问卡 10 条 |
+| D115 | 2027-04-07 | W17 | Agent 运行机制：ReAct / 工具 / 记忆 | ReAct loop、workflow vs agent、tool registry + JSON Schema、function calling、短期/摘要/长期记忆、state/checkpoint、重试/超时/预算、fallback、HITL、MCP、multi-agent 边界 | 手画 agent loop；对着自己的代码讲 5 个失败模式 | Agent 面试题库；自己的 agent.py | Agent 机制一页图 |
+| D116 | 2027-04-08 | W17 | 评测、Trace 与工程化 | golden set、任务成功率、工具成功率、平均步数、P95 延迟、token 成本；Langfuse trace；线上监控/降级/幂等/缓存/限流；prompt injection、权限、沙箱 | 把项目评测表改成面试口述版；准备“线上出问题怎么排查”3 个案例 | Agent 面试题库；Langfuse | 评测与故障排查卡 |
+| D117 | 2027-04-09 | W17 | 系统设计：Agent 平台 + Text-to-SQL | 设计 Agent 平台（工具注册/版本、会话/记忆、预算、trace、评测、灰度、计费）与 Text-to-SQL Agent（大 schema、只读、超时、LIMIT、执行反馈）；做容量估算 | 每题白板 30 分钟，写 5 个关键取舍 | Agent 面试题库；System Design Primer | 2 张架构图 + 取舍清单 |
+| D118 | 2027-04-10 | W17 | 模拟面试 2 轮 | 45 分钟/轮：项目深挖 + Agent 专项 + 1 道 Python + 1 道 SQL + 反问；录音复盘 | 找朋友/社区做 2 轮；列出 10 个答不好的问题；当天补答案 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
+| D119 | 2027-04-11 | W17 | 正式投递与 30 天补强 | 30 家目标公司（AI 应用/数据智能/企业服务/数据库/BI）；内推；跟进表；按 JD 反查缺口；30 天补强计划 | 投 10 家；记录回复率；把高频缺口补进下一版简历 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
 
-### 资料清单
+## 资料清单
 
 | 类型 | 名称 | 链接 | 用途 | 周 | 优先级 |
 |:--|:--|:--|:--|:--|:--|
@@ -397,36 +416,11 @@
 | 文档 | [小林 coding](https://xiaolincoding.com/) | https://xiaolincoding.com/ | 后端/网络/数据库八股 | W16 | 选读 |
 | 文档 | [vLLM 文档](https://docs.vllm.ai/) | https://docs.vllm.ai/ | 推理服务与部署选型 | W15 | 选读 |
 | 工具 | [Ollama](https://ollama.com/) | https://ollama.com/ | 本地模型快速起服务 | W13 | 参考 |
+| 文档 | Agent 面试题库（本地） | — | W17 Agent 岗位专项题库与参考答案 | W17 | 必读 |
 
-### 说明
+## 说明
 
 - 第 8 周是缓冲周，正好覆盖除夕到初二：只复习，不讲新内容。
-- 如果你某周实际用时超过计划 30%，不要赶进度，顺延一周，总周期可拉长到 16-17 周。
+- 如果你某周实际用时超过计划 30%，不要赶进度，顺延一周，总周期可拉长到 17-18 周。
 - 每周末的产出必须能运行；跑不起来就先修，不要进入下一周。
-- 学完这 112 天，再进入 LLM 工程 / AI Infra 方向；不要提前跳。
-
----
-
-## 附录：仓库结构
-
-```
-ai-infra-90days/
-├── README.md                     # 本文件（计划正文）
-├── docs/
-│   ├── AI基础与项目112天计划.xlsx   # 每日计划表 + 资料清单 + 打卡表
-│   └── plan.md                   # 计划 Markdown 备份
-├── assignments/
-│   ├── README.md                 # 大作业总览与提交说明
-│   ├── month1/                   # Python + 数学
-│   ├── month2/                   # 机器学习 + 神经网络
-│   ├── month3/                   # PyTorch + Transformer + LLM
-│   └── final/                    # Text-to-SQL + Agent + 面试题库
-├── Python/                       # 日常练习
-└── work/                         # 你的每日代码（建议按 D01、D02 分目录）
-```
-
-## 资料说明
-
-- 所有资料链接在 `docs/AI基础与项目112天计划.xlsx` 的「资料清单」页，共 88 条，标注了类型、用途、对应周、优先级和预计耗时。
-- 国内访问 HuggingFace 可用 `hf-mirror.com`；YouTube 课程可在 B 站找搬运。
-- 新增的工程化资料：FastAPI、Docker、pgvector、Langfuse、MCP、RAGAS、LeetCode、System Design Primer。
+- 学完这 119 天，再进入 LLM 工程 / AI Infra 方向；不要提前跳。
