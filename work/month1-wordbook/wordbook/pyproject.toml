@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wordbook"
+version = "0.1.0"
+description = "一个使用 dataclasses-json 序列化的命令行单词本"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["dataclasses-json>=0.6.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["wordbook*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

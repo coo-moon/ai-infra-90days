@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "apple",
+      "meaning": "苹果",
+      "created_at": "2026-12-20T10:00:00"
+    },
+    {
+      "word": "banana",
+      "meaning": "香蕉",
+      "created_at": "2026-12-20T10:05:00"
+    },
+    {
+      "word": "cherry",
+      "meaning": "樱桃",
+      "created_at": "2026-12-20T10:10:00"
+    }
+  ]
+}
