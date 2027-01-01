@@ -1,0 +1,74 @@
+这是 W2 周六项目（D13，12/26）CSV 统计 CLI，对应 W2 的 argparse、CSV 读写、过滤 / 排序、TopN、分组、异常处理和 pytest。
+目标
+写一个命令行小工具：读取一份带表头的 CSV，支持汇总、过滤、排序、分组统计，并用 3 个 pytest 测试覆盖核心逻辑。重点是学会用标准库写一个可测试的小工具，并不追求复杂功能。
+功能
+1. summary：汇总
+
+python csvstats.py summary data.csv
+输出：
+行数、列数
+数值列：非空数量、最小值、最大值、平均值
+文本列：非空数量、唯一值数量
+2. filter：过滤
+
+python csvstats.py filter data.csv --where "city=杭州"
+只支持单条件精确匹配，这样够用。
+3. sort：排序 / TopN
+
+python csvstats.py sort data.csv --by salary --desc --top 3
+--by 指定列
+--desc 降序，默认升序
+--top N 只取前 N 行
+4. group：分组统计
+
+python csvstats.py group data.csv --by city --value salary --op mean --top 3
+--by 分组列
+--value 数值列
+--op 支持 count、sum、mean、min、max
+--top N 取前 N 组
+示例数据：
+
+name,city,salary,age
+张三,杭州,15000,28
+李四,上海,22000,32
+王五,杭州,18000,35
+赵六,北京,12000,26
+summary 应能得到：4 行、4 列；salary 的均值 16750，age 的均值 30.25。
+错误处理
+文件不存在：提示 文件不存在: xxx，返回非零退出码
+CSV 为空或没有表头：明确报错
+缺少列：提示 找不到列: xxx，并列出可用列
+数值列出现非数字（空值可跳过）：报出行号，不要只抛 traceback
+--top 小于等于 0：明确报错
+group --op mean/sum 没传 --value：明确报错
+编码用 utf-8-sig，避免 BOM 问题
+代码要求
+只用标准库：csv、argparse、statistics（或自己算均值）、collections
+用函数拆分，例如：load_csv()、to_number()、cmd_summary()、cmd_filter()、cmd_sort()、cmd_group()、main()
+不要求 pandas，不要求 class，用函数即可
+代码约 100-150 行
+用 if __name__ == "__main__": main() 启动
+交付物
+
+csvstats.py
+test_csvstats.py
+sample.csv
+README.md
+README 需要包含：
+如何运行
+每个子命令的示例
+数据格式
+已知限制
+pytest 至少 3 个测试
+summary：样例 CSV 的行数、列数、salary 均值正确
+filter + sort --top：返回记录和顺序正确
+错误处理：缺列或文件不存在时返回非零，并输出清晰错误
+验收清单
+ summary 能输出行数、列数和数值列统计
+ filter --where "city=杭州" 能正确过滤
+ sort --by salary --desc --top 3 能正确排序截断
+ group --by city --value salary --op mean 能正确分组
+ 空 CSV、缺列、非数字、文件不存在都有清晰提示
+ pytest 至少 3 个测试全部通过
+ README 能让别人直接跑起来
+一句话版本：输入一份 CSV，能 summary、filter、sort、group，出错不崩，3 个 pytest 通过。
