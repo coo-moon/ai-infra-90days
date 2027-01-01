@@ -1,8 +1,8 @@
 # AI Infra 转型：119 天 AI 基础 + LLM 应用求职计划
 
 > 面向 **数据库内核工程师（TP / OLAP）转 LLM 应用开发** 的从零路线。
-> 计划排期：2026-12-07 → 2027-04-04，工作日 1.5h、周末 4h，合计约 265h。
-> **按实际开始日 2026-12-07 排期；每日推送日期与表内一致。**
+> 计划排期：2026-12-18 → 2027-04-15，工作日 1.5h、周末 4h，合计约 265h。
+> **2027-01-01 起实际进度重置为 D15；每日推送日期与表内一致。**
 > 目标不是“会调 API”，而是能独立交付 **可部署、可评测、可观测** 的 RAG / Agent 服务，并能在面试中讲清楚取舍。
 
 ## 先回答：学这些够不够？
@@ -92,9 +92,9 @@
 
 # AI 基础 + 项目实战 119 天学习计划（LLM 应用求职版）
 
-> 2026-12-07 → 2027-04-04｜工作日 1.5h、周末 4h，合计约 265h｜Python 零基础、AI 零基础适用
+> 2026-12-18 → 2027-04-15｜工作日 1.5h、周末 4h，合计约 265h｜Python 零基础、AI 零基础适用
 
-> 日期按实际开始日 2026-12-07 排期；每日推送与表内日期一致。
+> 2027-01-01 起实际进度重置为 D15；每日推送与表内日期一致。
 
 ## 这份计划怎么排的
 
@@ -204,125 +204,125 @@
 
 | 天 | 日期 | 周 | 主题 | 主任务 | 练习 | 资料 | 产出 |
 |:--|:--|:--|:--|:--|:--|:--|:--|
-| D1 | 2026-12-07 | W1 | 环境 + 第一行代码 | 安装 Python 3.12 与 VS Code；配置终端；学 print、变量、四种基本类型、类型转换 | 写 8 个小程序：温度转换、BMI、自我介绍、单位换算等，保存为 day01.py | 廖雪峰 1-2 章；CS50P Week 0 | day01.py 能运行，环境可用 |
-| D2 | 2026-12-08 | W1 | 输入输出与条件判断 | input 与 f-string 格式化；if/elif/else；比较与逻辑运算符；布尔短路 | 10 题：奇偶判断、成绩等级、闰年、三数最大值、简易计算器 | 廖雪峰 3-4 章；Python-100-Days Day1-3 | 10 题全部跑通 |
-| D3 | 2026-12-09 | W1 | 循环 | for/while/range；break/continue；嵌套循环；计数器与累加器模式 | 九九乘法表、FizzBuzz、猜数字、1-100 求和、判断素数 | 廖雪峰 5 章；Python-100-Days Day4-5 | 5 个练习 + 笔记 |
-| D4 | 2026-12-10 | W1 | 列表与元组 | 列表增删改查、切片、排序、遍历；元组不可变；可变对象的引用问题 | 8 题：去重、最大最小、反转、合并有序列表、列表推导式 | 廖雪峰 6 章；Python Tutor 可视化 | 8 题 + 一段可视化截图 |
-| D5 | 2026-12-11 | W1 | 字典与集合 | dict 增删改查、遍历、items/get；set 交并差；哈希表直觉 | 词频统计、两数之和、内存版成绩管理 | 廖雪峰 7 章 | 词频统计脚本 |
-| D6 | 2026-12-12 | W1 | 周六项目：命令行单词本 | 需求拆解；dict/list 存数据；增删改查；JSON 读写；异常处理 | 完成项目 + README（如何运行、功能、示例） | 本周笔记；Python 官方 json 文档 | 单词本可用，支持增删查改 |
-| D7 | 2026-12-13 | W1 | 复盘与自测 | 重做本周错题；20 题自测；整理笔记 | 写《Python 第一周：10 个坑与 10 个收获》 | 本周全部资料 | 笔记 + 自测 ≥16/20 |
-| D8 | 2026-12-14 | W2 | 文件与异常 | open/with/编码；读写 txt/csv/json；try/except/else/finally；常见异常类型 | 读 CSV 统计行列；把错误写进日志文件 | 廖雪峰 8-9 章 | 读写脚本 + 异常处理 |
-| D9 | 2026-12-15 | W2 | 模块、包与虚拟环境 | import/from/__name__；venv 创建激活；pip 与 requirements.txt；用 requests 调 API | 建 venv、装 requests、调用公开 API 并保存 JSON | 廖雪峰 10 章；Python 官方 venv 文档 | 虚拟环境 + API 脚本 |
-| D10 | 2026-12-16 | W2 | 函数进阶 | 默认参数、关键字参数、*args/**kwargs；返回值；作用域；lambda/map/filter | 把前 8 天代码重构成函数；写 5 个可复用工具函数 | 廖雪峰 11 章 | 重构后的代码 |
-| D11 | 2026-12-17 | W2 | 类与对象 | class/__init__/self/实例属性/方法；继承；__str__；dataclass | 用类重写单词本（Word 与 WordBook 两个类） | 廖雪峰 12 章；Python 官方 dataclasses | 面向对象版单词本 |
-| D12 | 2026-12-18 | W2 | 标准库与调试 | pathlib/os/datetime/collections/json；print 调试；pdb 与 VS Code 断点；PEP8 | 用断点调一个故意写错的程序；用 black 格式化代码 | Python 官方标准库速览；pytest 文档（预习） | 调试记录 + 格式化代码 |
-| D13 | 2026-12-19 | W2 | 周六项目：CSV 统计 CLI | argparse；读 CSV；过滤/排序/TopN/分组；异常处理；pytest 写 3 个测试 | 完成项目 + README + 测试通过 | Python 官方 argparse；pytest 文档 | CLI 可运行，测试通过 |
-| D14 | 2026-12-20 | W2 | 复盘与重构 | 代码 review；拆分函数；加类型注解；对比第一周代码 | 写《我的 Python 代码 review 清单》 | 本周代码 | 重构提交 + 清单 |
-| D15 | 2026-12-21 | W3 | NumPy 基础 | ndarray 创建、形状、dtype、索引、切片、reshape | 20 个数组操作；用数组算均值/方差/最大最小值 | NumPy 官方 beginner guide | 20 个操作练习 |
-| D16 | 2026-12-22 | W3 | NumPy 运算 | 广播、向量化、矩阵乘、axis 聚合、布尔索引 | 用向量化替代 3 个 for 循环，比较耗时 | NumPy 官方 broadcasting | 速度对比表 |
-| D17 | 2026-12-23 | W3 | Pandas 基础 | Series/DataFrame；read_csv；head/info/describe；选择与筛选 | 加载泰坦尼克数据，回答 10 个问题 | Pandas 10 minutes；Kaggle Titanic | 10 个问题的答案 |
-| D18 | 2026-12-24 | W3 | Pandas 进阶 | 缺失值、重复值、类型转换；groupby/agg；merge；排序 | 分组统计 + 透视表 | Pandas 官方 user guide | 分组分析代码 |
-| D19 | 2026-12-25 | W3 | Matplotlib 画图 | 折线、散点、柱状、直方图；标题/标签/图例；子图 | 画 4 张图并保存 PNG | Matplotlib 官方教程 | 4 张图 |
-| D20 | 2026-12-26 | W3 | 周六项目：数据分析 | 选一份 CSV；提出问题→清洗→分析→可视化→结论 | 完成 Jupyter Notebook | 本周全部资料 | Notebook 可运行 |
-| D21 | 2026-12-27 | W3 | 复盘与报告 | 整理 Notebook；检查图表是否清楚；写结论 | 500 字分析报告 | 自己的 Notebook | 报告 + 项目 v1 |
-| D22 | 2026-12-28 | W4 | 向量与矩阵 | 向量、点积、范数；矩阵乘、转置、单位矩阵；用 numpy 验证 | 手算 5 个矩阵乘法，代码验证 | 3B1B 线代 1-4；NumPy 线代 | 手算 + 代码对照 |
-| D23 | 2026-12-29 | W4 | 线性变换与特征值 | 线性变换的几何直觉；秩与逆；特征值/特征向量直觉 | 用 numpy 算特征值；写 3 条直觉总结 | 3B1B 线代 5-8 | 3 条直觉 + 代码 |
-| D24 | 2026-12-30 | W4 | 导数与梯度 | 导数定义、常见导数、偏导、梯度；数值微分 | 用 Python 数值求导验证 5 个函数 | 3B1B 微积分；《深度学习入门》附录 | 数值求导脚本 |
-| D25 | 2026-12-31 | W4 | 链式法则与计算图 | 链式法则；计算图；手写标量 autodiff（Value 类） | 对 sin(x)*x^2 求导，与解析解对比 | 3B1B 反向传播；micrograd 前 30 分钟（选） | mini autodiff 可用 |
-| D26 | 2027-01-01 | W4 | 概率基础 | 随机变量、分布、期望、方差；条件概率、贝叶斯；独立 | 模拟掷骰子/正态分布，验证期望与方差 | 3B1B 概率（选）；《深度学习入门》补充 | 模拟脚本 + 结论 |
-| D27 | 2027-01-02 | W4 | 信息论：熵与交叉熵 | 熵、交叉熵、KL 散度；最大似然直觉 | 计算两个分布的交叉熵；解释分类为何用交叉熵 | 中文博客：交叉熵直观解释 | 一页纸笔记 |
-| D28 | 2027-01-03 | W4 | 复盘 + 公式表 | 整理一页纸公式表；重做错题 | 自测 15 题 | 本周笔记 | 公式表 + 自测 |
-| D29 | 2027-01-04 | W5 | 机器学习地图 | 监督/无监督/强化；特征与标签；训练/验证/测试；过拟合概念 | 用自己的话解释 5 个概念；画一张 ML 流程图 | 李宏毅 ML2023 第 1 讲；d2l 1-2 章 | 概念图 |
-| D30 | 2027-01-05 | W5 | 线性回归 | 模型、MSE 损失、闭式解；numpy 实现 | 合成数据拟合，画回归线 | 李宏毅 第 2-3 讲；d2l 3.1-3.2 | linreg.py + 图 |
-| D31 | 2027-01-06 | W5 | 梯度下降 | 梯度、学习率、迭代；batch 与 SGD；手写训练循环 | 对比 3 个学习率的收敛曲线 | 3B1B 梯度下降；Ruder 博客 | 三条 loss 曲线 |
-| D32 | 2027-01-07 | W5 | 逻辑回归 | sigmoid、交叉熵、决策边界；numpy 实现二分类 | 二维数据训练，画决策边界 | 李宏毅 第 4 讲；d2l 3.3 | logreg.py + 决策边界图 |
-| D33 | 2027-01-08 | W5 | 过拟合与正则化 | 偏差-方差；L1/L2；训练/验证曲线；早停 | 多项式回归演示过拟合与正则化 | 李宏毅 第 5 讲；d2l 4.4 | 对比实验图 |
-| D34 | 2027-01-09 | W5 | 周六项目：回归对比 | numpy 与 sklearn 分别实现线性/逻辑回归；对比损失、指标、代码量 | 写报告：数据/方法/结果/结论 | sklearn 文档；d2l 3.1-3.3 | 报告 + 代码 |
-| D35 | 2027-01-10 | W5 | 复盘与自测 | 整理 ML 公式与代码模板；20 题自测 | 错题重做 | 本周笔记 | 模板 + 自测 |
-| D36 | 2027-01-11 | W6 | KNN | 距离度量、K 的选择、优缺点；sklearn 实现 | 鸢尾花分类，画 K 与准确率曲线 | sklearn KNN 文档 | 曲线 + 结论 |
-| D37 | 2027-01-12 | W6 | 决策树 | 信息增益、Gini、剪枝；sklearn 实现 | 可视化一棵树，调 max_depth | sklearn 决策树文档 | 树图 + 分析 |
-| D38 | 2027-01-13 | W6 | 随机森林与集成 | Bagging/Boosting 直觉；特征重要性 | 随机森林 vs 单棵树对比 | sklearn 集成文档 | 对比表 |
-| D39 | 2027-01-14 | W6 | 无监督学习 | KMeans 与 PCA 的直觉和应用 | 对数据聚类并可视化；PCA 降到 2 维 | sklearn 聚类/PCA 文档 | 两张图 |
-| D40 | 2027-01-15 | W6 | 特征工程 | 标准化、归一化、独热编码、缺失值、特征交叉 | 对泰坦尼克数据做特征工程 | Kaggle Learn Feature Engineering | 处理后的数据集 |
-| D41 | 2027-01-16 | W6 | 周六项目：泰坦尼克 | EDA→特征→模型→评估→结论；至少试 3 个模型 | 提交 Kaggle（可选）+ 项目报告 | Kaggle Titanic；sklearn 文档 | 项目 + 报告 |
-| D42 | 2027-01-17 | W6 | M1 验收 | 对照 M1 标准自检；补最弱的 2 项 | 写 M1 总结：会了什么、还差什么 | 全部笔记 | M1 验收通过 |
-| D43 | 2027-01-18 | W7 | 感知机与 MLP | 感知机→多层网络；为什么需要非线性；常见激活函数 | 手算一个 2 层网络的前向传播 | 3B1B 神经网络 1-2；《深度学习入门》3 章 | 手算过程 |
-| D44 | 2027-01-19 | W7 | 前向传播 | 矩阵形式的前向；batch；输出层设计 | numpy 实现 2 层 MLP 的前向 | 《深度学习入门》3 章 | forward.py |
-| D45 | 2027-01-20 | W7 | 损失函数 | MSE 与交叉熵；为什么分类用交叉熵；数值稳定性 | 实现并对比两个损失函数 | 《深度学习入门》4 章 | loss.py |
-| D46 | 2027-01-21 | W7 | 反向传播（手推） | 链式法则逐层推导；梯度形状；整理一页纸推导 | 手推 2 层 MLP 的梯度 | 3B1B 反向传播；《深度学习入门》5 章 | 一页纸推导 |
-| D47 | 2027-01-22 | W7 | 反向传播（代码） | numpy 实现完整 MLP 训练（MNIST 子集） | 训练到测试准确率 >95% | 《深度学习入门》5-6 章 | mlp_numpy.py |
-| D48 | 2027-01-23 | W7 | 周六：训练调试 | 梯度消失/爆炸/初始化；学习率；调参方法 | 对比不同初始化与学习率的训练曲线 | 本周代码；d2l 6 章（选） | 对比报告 |
-| D49 | 2027-01-24 | W7 | 复盘 | 整理手推与代码；读 Karpathy 反向传播博客 | 写《我理解的 backprop》 | Karpathy 博客；本周笔记 | 博客笔记 |
-| D50 | 2027-01-25 | W8 | 复习 Python | 重做 10 道错题；复习文件与类 | 一小时重写单词本 | 前 3 周笔记 | 重写完成 |
-| D51 | 2027-01-26 | W8 | 复习 NumPy/Pandas | 重做数据分析项目中的 3 个操作 | 不看代码复现 groupby/merge | 第 3 周笔记 | 复现成功 |
-| D52 | 2027-01-27 | W8 | 复习数学 | 重做梯度推导；复习矩阵乘与链式法则 | 默写公式表 | 第 4 周笔记 | 默写 ≥80% |
-| D53 | 2027-01-28 | W8 | 复习机器学习 | 重做线性/逻辑回归；复习评估指标 | 手算一个混淆矩阵 | 第 5-6 周笔记 | 手算正确 |
-| D54 | 2027-01-29 | W8 | 除夕：休息 | 不安排学习，陪家人 | — | — | 休息 |
-| D55 | 2027-01-30 | W8 | 春节：休息 | 不安排学习 | — | — | 休息 |
-| D56 | 2027-01-31 | W8 | 轻量复盘 | 翻一翻前 7 周笔记；整理没弄懂的 5 个问题 | 把问题写进下一阶段清单 | — | 问题清单 |
-| D57 | 2027-02-01 | W9 | PyTorch 张量 | tensor 创建、形状、device、dtype、索引、广播 | 把 NumPy 练习用 tensor 重写 10 个 | PyTorch 官方 Quickstart | tensor 练习 |
-| D58 | 2027-02-02 | W9 | autograd | requires_grad、backward、计算图、梯度累加 | 与手写梯度对比（线性回归） | PyTorch autograd 教程 | 梯度对比 |
-| D59 | 2027-02-03 | W9 | nn.Module 与训练循环 | nn.Linear、损失、优化器、zero_grad/step | 写第一个完整训练脚本 | PyTorch 官方训练流程教程 | train.py 跑通 |
-| D60 | 2027-02-04 | W9 | Dataset 与 DataLoader | Dataset/DataLoader/transforms/batch | 加载 MNIST，检查 batch 形状 | PyTorch DataLoader 教程 | 数据加载代码 |
-| D61 | 2027-02-05 | W9 | MNIST MLP | 训练、评估、保存、加载 | 测试集准确率 >97% | PyTorch 官方示例 | 模型文件 + 准确率 |
-| D62 | 2027-02-06 | W9 | 周六：训练技巧 | lr schedule、早停、TensorBoard、GPU | 对比 3 组超参 | PyTorch 文档；TensorBoard 教程 | 对比表 |
-| D63 | 2027-02-07 | W9 | 复盘 | 把 numpy MLP 改写成 PyTorch，对比差异 | 写《从 numpy 到 PyTorch 的 5 个差异》 | 本周代码 | 笔记 |
-| D64 | 2027-02-08 | W10 | 优化器 | SGD、Momentum、Adam、AdamW 的区别与适用场景 | 同一模型跑 4 组优化器对比 | PyTorch optim 文档；Ruder 博客 | 4 条曲线 |
-| D65 | 2027-02-09 | W10 | 正则化与归一化 | Dropout、Weight Decay、BatchNorm、数据增强 | 对比有无 BN/Dropout 的效果 | d2l 7 章；PyTorch 文档 | 对比实验 |
-| D66 | 2027-02-10 | W10 | CNN 直觉 | 卷积、池化、感受野、通道 | 手算一个卷积层的输出尺寸 | CS231n CNN 笔记 | 手算过程 |
-| D67 | 2027-02-11 | W10 | CNN 实现 | 用 PyTorch 写 LeNet | FashionMNIST 训练 | PyTorch CNN 教程 | CNN 训练脚本 |
-| D68 | 2027-02-12 | W10 | 迁移学习 | 预训练模型、冻结、微调 | 用 ResNet18 做小数据集分类 | PyTorch 迁移学习教程 | 微调脚本 |
-| D69 | 2027-02-13 | W10 | 周六项目：图像分类 | 数据→模型→训练→评估→错误分析 | 报告 + 混淆矩阵 | 本周全部代码 | 项目报告 |
-| D70 | 2027-02-14 | W10 | M2 验收 | 对照 M2 标准自检；补弱项 | 写 M2 总结 | 全部笔记 | M2 验收通过 |
-| D71 | 2027-02-15 | W11 | 序列模型与 RNN | RNN 直觉、长依赖、梯度问题；为什么需要 attention | 画一张 RNN 按时间展开的图 | colah LSTM 博客；李宏毅 RNN 讲 | RNN 展开图 |
-| D72 | 2027-02-16 | W11 | Attention 直觉 | Query/Key/Value；相似度；加权求和 | 手算 3 个 token 的 attention 权重 | Illustrated Transformer 前半 | 手算过程 |
-| D73 | 2027-02-17 | W11 | Scaled Dot-Product Attention | 公式、缩放因子、softmax、mask | numpy 实现并通过数值测试 | Attention 论文 3.2 节 | attention.py |
-| D74 | 2027-02-18 | W11 | Multi-Head Attention | 多头、拼接、线性投影、维度推导 | 实现 multi-head 并与单头对比 | Attention 论文 3.2.2 节 | multihead.py |
-| D75 | 2027-02-19 | W11 | 位置编码、残差、LayerNorm | 为什么需要位置信息；正弦编码；残差与归一化 | 实现三种组件并接入模型 | Attention 论文 3.5 节；Pre-LN 论文（选） | 组件代码 |
-| D76 | 2027-02-20 | W11 | 周六：论文精读（一） | 架构图、Encoder、Decoder、多头注意力；逐段读 | 画自己的 Transformer 架构图 | Attention Is All You Need | 架构图 |
-| D77 | 2027-02-21 | W11 | 论文精读（二）+ M3 | 训练设置、结果、消融实验；一页纸总结 | 录 5 分钟讲解，检查自己是否真懂 | 论文 4-6 节 | M3 验收 + 录音 |
-| D78 | 2027-02-22 | W12 | 组装 Transformer Block | Encoder/Decoder block 的代码结构 | 用 PyTorch 组装并跑通前向 | The Annotated Transformer | block.py |
-| D79 | 2027-02-23 | W12 | Toy 任务训练 | 复制任务、排序任务或字符级语言模型 | 选一个任务训练，观察 loss | nanoGPT（只看模型定义） | 训练脚本 |
-| D80 | 2027-02-24 | W12 | Tokenizer 与 BPE | 字符/词/BPE 的区别；手写简化 BPE | 训练一个自己的 tokenizer | minbpe 视频/代码（选） | tokenizer.py |
-| D81 | 2027-02-25 | W12 | 字符级文本生成 | 小 Transformer + 采样 | 训练并生成一段文本 | nanoGPT | 生成样例 |
-| D82 | 2027-02-26 | W12 | 训练调试与采样 | 过拟合小数据；temperature/top-k | 对比不同温度的生成效果 | 本周代码 | 对比表 |
-| D83 | 2027-02-27 | W12 | 周六：整理与画图 | README、架构图、关键代码注释 | 画一张 Transformer 数据流图 | 本周代码 | 项目 README |
-| D84 | 2027-02-28 | W12 | 周日：博客 | 写《图解 Transformer：从公式到代码》 | 发布到博客/知乎/掘金 | 全部笔记 | 博客发布 |
-| D85 | 2027-03-01 | W13 | LLM API 工程化 | OpenAI 兼容 API、chat template、流式输出(SSE)、重试/超时、token 计数与成本核算 | 写一个流式 CLI 聊天，记录每次请求的 token、耗时、费用 | 硅基流动；DeepSeek 开放平台；OpenAI API 参考 | stream_chat.py + 成本日志 |
-| D86 | 2027-03-02 | W13 | Prompt 工程与结构化输出 | JSON Schema、Function Calling、few-shot、CoT、结构化抽取；Prompt 注入初识 | 做一个信息抽取服务：输入文本，输出严格 JSON；写 10 条测试 | Anthropic Prompt Engineering；OpenAI Function Calling；Pydantic | extract.py + 10 条测试 |
-| D87 | 2027-03-03 | W13 | RAG 生产化（上） | 切分策略（固定/语义/父子）、embedding 选型、BM25+向量混合检索、metadata 过滤 | 对 docs/ 建混合索引，测 Recall@5，和纯向量检索对比 | llm-universe；Chroma；rank_bm25；pgvector | retriever.py + 对比表 |
-| D88 | 2027-03-04 | W13 | RAG 生产化（下） | Rerank、query rewrite、引用与上下文拼装；RAGAS / LLM-as-judge 评测 | 做 30 条 QA 评测集，比较 baseline / +混合检索 / +rerank | RAGAS；RAG 论文；DeepEval | eval 报告 + 错误分析 |
-| D89 | 2027-03-05 | W13 | FastAPI 服务化 | async 路由、Pydantic 请求/响应、SSE 流式、异常处理、日志、鉴权与限流 | 把 RAG 封装成 /chat 和 /search，自动生成 OpenAPI 文档 | FastAPI 官方文档；Pydantic | app.py + /docs 可访问 |
-| D90 | 2027-03-06 | W13 | 安全、缓存与可观测 | Prompt 注入与越权、PII、内容审核、Redis 缓存、Langfuse 追踪、成本/延迟指标 | 给服务加输入护栏、语义缓存、trace 和成本看板 | Langfuse；Redis 文档；OWASP LLM Top 10 | guard.py + trace 截图 |
-| D91 | 2027-03-07 | W13 | Docker 部署与 CI | Dockerfile、docker-compose（API+pgvector+Redis）、环境变量、健康检查、GitHub Actions | 一条命令本地起全套服务；CI 跑 lint + pytest | Docker Get Started；GitHub Actions | docker-compose.yml + CI 绿 |
-| D92 | 2027-03-08 | W14 | 项目立项 + 评测集 | 明确目标与指标（执行准确率/有效 SQL 率/P95/单次成本）；Docker 起 PostgreSQL + Chinook；建 50 题评测集 | 写 README 初稿 + 指标表；先准备 10 条问题跑通 | PostgreSQL Docker 镜像；Chinook；BIRD 指标 | eval/questions.jsonl（50 题） |
-| D93 | 2027-03-09 | W14 | Schema 抽取与检索 | 从 information_schema 抽取表/列/类型/主外键；生成紧凑 schema；schema linking/检索 | 写 schema_extractor.py，输出 JSON 与文本；实现按问题选 3-5 张表 | PostgreSQL information_schema；SQLGlot | schema.json + schema_retriever.py |
-| D94 | 2027-03-10 | W14 | Baseline SQL + 安全 | Prompt 设计、few-shot 示例选择；只读账号、LIMIT、5s 超时、SQL 安全校验 | 跑 30 题 baseline，记录有效 SQL 率与执行准确率 | SQLGlot；硅基流动/DeepSeek API | baseline 结果表 + guard.py |
-| D95 | 2027-03-11 | W14 | 执行反馈自修复 | 捕获语法/执行/空结果错误；错误信息回填重写；最多 2 次；对比修复前后 | 实现 repair loop，统计提升幅度与典型错误 | PostgreSQL EXPLAIN；SQLGlot | repair.py + 提升数据 |
-| D96 | 2027-03-12 | W14 | FastAPI 服务化 |  /query、/health、流式返回、鉴权、限流、请求校验、错误码 | 把 Text-to-SQL 封装成 HTTP 服务，写 5 个接口测试 | FastAPI；Pydantic | app.py + OpenAPI |
-| D97 | 2027-03-13 | W14 | 周六：评测、压测与错误分析 | 50 题评测；按选错表/漏 join/聚合错/语法错分类；locust 压测 P95 | 写 eval.py + 压测脚本 + 错误分析报告 | BIRD 指标；RAGAS；Locust | report.md + 压测曲线 |
-| D98 | 2027-03-14 | W14 | 周日：部署与作品集 | Docker Compose、Langfuse/日志、README、架构图、2 分钟 demo、技术博客；部署到可访问地址 | 录 demo；发布博客；把线上地址写进简历 | Docker；Langfuse | 项目一上线 + 博客 |
-| D99 | 2027-03-15 | W15 | Agent 架构与工具层 | 任务定义（查库+查文档+计算）；工具清单；ReAct 状态机；步数/token/时间预算；Pydantic 校验 | 画架构图与状态机；实现 sql_query/search_docs/calculator/finish 四个工具 | ReAct 论文；Anthropic Building Effective Agents；Pydantic | 设计文档 + tools.py |
-| D100 | 2027-03-16 | W15 | 手写 ReAct 主循环 | Thought/Action/Observation；解析模型输出；调用工具；最大步数；错误恢复；循环检测 | 不用框架手写 agent loop，跑通 3 个任务（含 1 个多步） | ReAct 论文；OpenAI Function Calling | agent.py + 3 条 trace |
-| D101 | 2027-03-17 | W15 | 记忆、Trace 与回放 | 会话历史管理；工具结果截断/摘要；trace JSONL；失败重放 | 加 trace 日志，复现一次失败并定位；实现 replay | 自己的代码；Langfuse | trace 文件 + 复盘 |
-| D102 | 2027-03-18 | W15 | MCP 工具化 | MCP 协议；把 sql_query/search_docs 暴露为 MCP 工具；写 server + client | 实现 MCP server，并用 client 调用成功 | Model Context Protocol | mcp_server.py + 调用截图 |
-| D103 | 2027-03-19 | W15 | Agent 评估与护栏 | 10 任务 golden set（含多步/歧义/越权）；成功率/步数/成本/延迟；与直接问模型对比；输入输出护栏 | 跑评测并填表；补 5 个安全测试 | RAGAS / DeepEval；OWASP LLM Top 10 | 评测报告 + 安全测试 |
-| D104 | 2027-03-20 | W15 | 周六：服务化与部署 | FastAPI /agent、SSE、鉴权、限流、Docker、健康检查、日志 | 把 Agent 封装成服务并部署；用 curl 和前端各测一次 | FastAPI；Docker | 线上 Agent API |
-| D105 | 2027-03-21 | W15 | 周日：整合与 M5 | 整合 Text-to-SQL + RAG；端到端“上传文档→提问→查库→回答”；README/架构图/视频/博客；对照 M5 | 录 2 分钟 demo；发布作品集；写复盘 | — | M5 验收 + 作品集 |
-| D106 | 2027-03-22 | W16 | 简历与项目叙事 | DB→LLM 应用转型叙事；STAR；把两个项目写成可追问的 6 条 bullet；一页版 + 详细版 | 写两版简历；找 3 个朋友挑刺；准备 1 分钟/3 分钟自我介绍 | 自己的项目；STAR 模板 | 简历 v1 + 项目 bullet |
-| D107 | 2027-03-23 | W16 | Python 手撕 | 数组、哈希、双指针、栈、队列、BFS/DFS、二分、堆；时间/空间复杂度 | 20 道 LeetCode（Easy 12 + Medium 8），每题写思路和复杂度 | LeetCode 中国；Hello 算法 | 20 题代码 + 错题本 |
-| D108 | 2027-03-24 | W16 | SQL 手撕 | JOIN、GROUP BY/HAVING、窗口函数、子查询、去重、TopN | 20 道 SQL 题（含 5 道窗口函数），在 PostgreSQL 上验证 | LeetCode 数据库题库；PostgreSQL 文档 | 20 条 SQL + 结果 |
-| D109 | 2027-03-25 | W16 | LLM 八股 | tokenizer、attention、KV cache、位置编码、RAG、Agent、LoRA、评估、成本、安全 | 整理 80 问答案；每个答案控制在 3 句话内；录音自述 | 《大模型基础》；Attention 论文；本项目笔记 | 80 问答案卡 |
-| D110 | 2027-03-26 | W16 | 系统设计 | 设计 RAG 问答、Agent 平台、Text-to-SQL 三个题：容量、存储、检索、缓存、限流、评测、成本 | 每个题画一张架构图，写 5 个关键取舍 | System Design Primer；小林 coding | 3 张架构图 + 取舍清单 |
-| D111 | 2027-03-27 | W16 | 模拟面试 | 项目深挖 + 八股 + 手撕 + 反问；控制 45 分钟；录音复盘 | 找朋友/社区做 2 轮模拟；列出 10 个答不好的问题 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
-| D112 | 2027-03-28 | W16 | 试水投递与复盘 | 30 家目标公司清单（AI 应用/数据智能/企业服务）；内推；跟进表；30 天补强计划 | 投 10 家试水；记录回复率；按 JD 反推补强 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
-| D113 | 2027-03-29 | W17 | Agent 岗位全景与项目叙事 | 对照 Agent JD 过一遍技能地图：LLM API/Prompt、RAG、工具调用、记忆、状态/检查点、预算、评测、Trace、MCP、部署；把 Text-to-SQL 与 ReAct 两个项目各写成 6 条 STAR bullet；准备 1 分钟/3 分钟自我介绍 | 录音 3 分钟；找朋友挑刺；把“为什么从 DB 转 LLM 应用”压成 3 句话 | Agent 面试题库；自己的项目 | 项目叙事 v2 + 录音 |
-| D114 | 2027-03-30 | W17 | RAG 深挖：从切分到评测 | 切分（固定/语义/父子）、hybrid retrieval、query rewrite、rerank、引用、权限、RAGAS/LLM-judge；用项目评测报告准备 10 个追问 | 画一张 RAG 数据流；每个环节说 1 个失败案例 + 1 个指标 | Agent 面试题库；自己的 RAG 评测报告 | RAG 追问卡 10 条 |
-| D115 | 2027-03-31 | W17 | Agent 运行机制：ReAct / 工具 / 记忆 | ReAct loop、workflow vs agent、tool registry + JSON Schema、function calling、短期/摘要/长期记忆、state/checkpoint、重试/超时/预算、fallback、HITL、MCP、multi-agent 边界 | 手画 agent loop；对着自己的代码讲 5 个失败模式 | Agent 面试题库；自己的 agent.py | Agent 机制一页图 |
-| D116 | 2027-04-01 | W17 | 评测、Trace 与工程化 | golden set、任务成功率、工具成功率、平均步数、P95 延迟、token 成本；Langfuse trace；线上监控/降级/幂等/缓存/限流；prompt injection、权限、沙箱 | 把项目评测表改成面试口述版；准备“线上出问题怎么排查”3 个案例 | Agent 面试题库；Langfuse | 评测与故障排查卡 |
-| D117 | 2027-04-02 | W17 | 系统设计：Agent 平台 + Text-to-SQL | 设计 Agent 平台（工具注册/版本、会话/记忆、预算、trace、评测、灰度、计费）与 Text-to-SQL Agent（大 schema、只读、超时、LIMIT、执行反馈）；做容量估算 | 每题白板 30 分钟，写 5 个关键取舍 | Agent 面试题库；System Design Primer | 2 张架构图 + 取舍清单 |
-| D118 | 2027-04-03 | W17 | 模拟面试 2 轮 | 45 分钟/轮：项目深挖 + Agent 专项 + 1 道 Python + 1 道 SQL + 反问；录音复盘 | 找朋友/社区做 2 轮；列出 10 个答不好的问题；当天补答案 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
-| D119 | 2027-04-04 | W17 | 正式投递与 30 天补强 | 30 家目标公司（AI 应用/数据智能/企业服务/数据库/BI）；内推；跟进表；按 JD 反查缺口；30 天补强计划 | 投 10 家；记录回复率；把高频缺口补进下一版简历 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
+| D1 | 2026-12-18 | W1 | 环境 + 第一行代码 | 安装 Python 3.12 与 VS Code；配置终端；学 print、变量、四种基本类型、类型转换 | 写 8 个小程序：温度转换、BMI、自我介绍、单位换算等，保存为 day01.py | 廖雪峰 1-2 章；CS50P Week 0 | day01.py 能运行，环境可用 |
+| D2 | 2026-12-19 | W1 | 输入输出与条件判断 | input 与 f-string 格式化；if/elif/else；比较与逻辑运算符；布尔短路 | 10 题：奇偶判断、成绩等级、闰年、三数最大值、简易计算器 | 廖雪峰 3-4 章；Python-100-Days Day1-3 | 10 题全部跑通 |
+| D3 | 2026-12-20 | W1 | 循环 | for/while/range；break/continue；嵌套循环；计数器与累加器模式 | 九九乘法表、FizzBuzz、猜数字、1-100 求和、判断素数 | 廖雪峰 5 章；Python-100-Days Day4-5 | 5 个练习 + 笔记 |
+| D4 | 2026-12-21 | W1 | 列表与元组 | 列表增删改查、切片、排序、遍历；元组不可变；可变对象的引用问题 | 8 题：去重、最大最小、反转、合并有序列表、列表推导式 | 廖雪峰 6 章；Python Tutor 可视化 | 8 题 + 一段可视化截图 |
+| D5 | 2026-12-22 | W1 | 字典与集合 | dict 增删改查、遍历、items/get；set 交并差；哈希表直觉 | 词频统计、两数之和、内存版成绩管理 | 廖雪峰 7 章 | 词频统计脚本 |
+| D6 | 2026-12-23 | W1 | 周六项目：命令行单词本 | 需求拆解；dict/list 存数据；增删改查；JSON 读写；异常处理 | 完成项目 + README（如何运行、功能、示例） | 本周笔记；Python 官方 json 文档 | 单词本可用，支持增删查改 |
+| D7 | 2026-12-24 | W1 | 复盘与自测 | 重做本周错题；20 题自测；整理笔记 | 写《Python 第一周：10 个坑与 10 个收获》 | 本周全部资料 | 笔记 + 自测 ≥16/20 |
+| D8 | 2026-12-25 | W2 | 文件与异常 | open/with/编码；读写 txt/csv/json；try/except/else/finally；常见异常类型 | 读 CSV 统计行列；把错误写进日志文件 | 廖雪峰 8-9 章 | 读写脚本 + 异常处理 |
+| D9 | 2026-12-26 | W2 | 模块、包与虚拟环境 | import/from/__name__；venv 创建激活；pip 与 requirements.txt；用 requests 调 API | 建 venv、装 requests、调用公开 API 并保存 JSON | 廖雪峰 10 章；Python 官方 venv 文档 | 虚拟环境 + API 脚本 |
+| D10 | 2026-12-27 | W2 | 函数进阶 | 默认参数、关键字参数、*args/**kwargs；返回值；作用域；lambda/map/filter | 把前 8 天代码重构成函数；写 5 个可复用工具函数 | 廖雪峰 11 章 | 重构后的代码 |
+| D11 | 2026-12-28 | W2 | 类与对象 | class/__init__/self/实例属性/方法；继承；__str__；dataclass | 用类重写单词本（Word 与 WordBook 两个类） | 廖雪峰 12 章；Python 官方 dataclasses | 面向对象版单词本 |
+| D12 | 2026-12-29 | W2 | 标准库与调试 | pathlib/os/datetime/collections/json；print 调试；pdb 与 VS Code 断点；PEP8 | 用断点调一个故意写错的程序；用 black 格式化代码 | Python 官方标准库速览；pytest 文档（预习） | 调试记录 + 格式化代码 |
+| D13 | 2026-12-30 | W2 | 周六项目：CSV 统计 CLI | argparse；读 CSV；过滤/排序/TopN/分组；异常处理；pytest 写 3 个测试 | 完成项目 + README + 测试通过 | Python 官方 argparse；pytest 文档 | CLI 可运行，测试通过 |
+| D14 | 2026-12-31 | W2 | 复盘与重构 | 代码 review；拆分函数；加类型注解；对比第一周代码 | 写《我的 Python 代码 review 清单》 | 本周代码 | 重构提交 + 清单 |
+| D15 | 2027-01-01 | W3 | NumPy 基础 | ndarray 创建、形状、dtype、索引、切片、reshape | 20 个数组操作；用数组算均值/方差/最大最小值 | NumPy 官方 beginner guide | 20 个操作练习 |
+| D16 | 2027-01-02 | W3 | NumPy 运算 | 广播、向量化、矩阵乘、axis 聚合、布尔索引 | 用向量化替代 3 个 for 循环，比较耗时 | NumPy 官方 broadcasting | 速度对比表 |
+| D17 | 2027-01-03 | W3 | Pandas 基础 | Series/DataFrame；read_csv；head/info/describe；选择与筛选 | 加载泰坦尼克数据，回答 10 个问题 | Pandas 10 minutes；Kaggle Titanic | 10 个问题的答案 |
+| D18 | 2027-01-04 | W3 | Pandas 进阶 | 缺失值、重复值、类型转换；groupby/agg；merge；排序 | 分组统计 + 透视表 | Pandas 官方 user guide | 分组分析代码 |
+| D19 | 2027-01-05 | W3 | Matplotlib 画图 | 折线、散点、柱状、直方图；标题/标签/图例；子图 | 画 4 张图并保存 PNG | Matplotlib 官方教程 | 4 张图 |
+| D20 | 2027-01-06 | W3 | 周六项目：数据分析 | 选一份 CSV；提出问题→清洗→分析→可视化→结论 | 完成 Jupyter Notebook | 本周全部资料 | Notebook 可运行 |
+| D21 | 2027-01-07 | W3 | 复盘与报告 | 整理 Notebook；检查图表是否清楚；写结论 | 500 字分析报告 | 自己的 Notebook | 报告 + 项目 v1 |
+| D22 | 2027-01-08 | W4 | 向量与矩阵 | 向量、点积、范数；矩阵乘、转置、单位矩阵；用 numpy 验证 | 手算 5 个矩阵乘法，代码验证 | 3B1B 线代 1-4；NumPy 线代 | 手算 + 代码对照 |
+| D23 | 2027-01-09 | W4 | 线性变换与特征值 | 线性变换的几何直觉；秩与逆；特征值/特征向量直觉 | 用 numpy 算特征值；写 3 条直觉总结 | 3B1B 线代 5-8 | 3 条直觉 + 代码 |
+| D24 | 2027-01-10 | W4 | 导数与梯度 | 导数定义、常见导数、偏导、梯度；数值微分 | 用 Python 数值求导验证 5 个函数 | 3B1B 微积分；《深度学习入门》附录 | 数值求导脚本 |
+| D25 | 2027-01-11 | W4 | 链式法则与计算图 | 链式法则；计算图；手写标量 autodiff（Value 类） | 对 sin(x)*x^2 求导，与解析解对比 | 3B1B 反向传播；micrograd 前 30 分钟（选） | mini autodiff 可用 |
+| D26 | 2027-01-12 | W4 | 概率基础 | 随机变量、分布、期望、方差；条件概率、贝叶斯；独立 | 模拟掷骰子/正态分布，验证期望与方差 | 3B1B 概率（选）；《深度学习入门》补充 | 模拟脚本 + 结论 |
+| D27 | 2027-01-13 | W4 | 信息论：熵与交叉熵 | 熵、交叉熵、KL 散度；最大似然直觉 | 计算两个分布的交叉熵；解释分类为何用交叉熵 | 中文博客：交叉熵直观解释 | 一页纸笔记 |
+| D28 | 2027-01-14 | W4 | 复盘 + 公式表 | 整理一页纸公式表；重做错题 | 自测 15 题 | 本周笔记 | 公式表 + 自测 |
+| D29 | 2027-01-15 | W5 | 机器学习地图 | 监督/无监督/强化；特征与标签；训练/验证/测试；过拟合概念 | 用自己的话解释 5 个概念；画一张 ML 流程图 | 李宏毅 ML2023 第 1 讲；d2l 1-2 章 | 概念图 |
+| D30 | 2027-01-16 | W5 | 线性回归 | 模型、MSE 损失、闭式解；numpy 实现 | 合成数据拟合，画回归线 | 李宏毅 第 2-3 讲；d2l 3.1-3.2 | linreg.py + 图 |
+| D31 | 2027-01-17 | W5 | 梯度下降 | 梯度、学习率、迭代；batch 与 SGD；手写训练循环 | 对比 3 个学习率的收敛曲线 | 3B1B 梯度下降；Ruder 博客 | 三条 loss 曲线 |
+| D32 | 2027-01-18 | W5 | 逻辑回归 | sigmoid、交叉熵、决策边界；numpy 实现二分类 | 二维数据训练，画决策边界 | 李宏毅 第 4 讲；d2l 3.3 | logreg.py + 决策边界图 |
+| D33 | 2027-01-19 | W5 | 过拟合与正则化 | 偏差-方差；L1/L2；训练/验证曲线；早停 | 多项式回归演示过拟合与正则化 | 李宏毅 第 5 讲；d2l 4.4 | 对比实验图 |
+| D34 | 2027-01-20 | W5 | 周六项目：回归对比 | numpy 与 sklearn 分别实现线性/逻辑回归；对比损失、指标、代码量 | 写报告：数据/方法/结果/结论 | sklearn 文档；d2l 3.1-3.3 | 报告 + 代码 |
+| D35 | 2027-01-21 | W5 | 复盘与自测 | 整理 ML 公式与代码模板；20 题自测 | 错题重做 | 本周笔记 | 模板 + 自测 |
+| D36 | 2027-01-22 | W6 | KNN | 距离度量、K 的选择、优缺点；sklearn 实现 | 鸢尾花分类，画 K 与准确率曲线 | sklearn KNN 文档 | 曲线 + 结论 |
+| D37 | 2027-01-23 | W6 | 决策树 | 信息增益、Gini、剪枝；sklearn 实现 | 可视化一棵树，调 max_depth | sklearn 决策树文档 | 树图 + 分析 |
+| D38 | 2027-01-24 | W6 | 随机森林与集成 | Bagging/Boosting 直觉；特征重要性 | 随机森林 vs 单棵树对比 | sklearn 集成文档 | 对比表 |
+| D39 | 2027-01-25 | W6 | 无监督学习 | KMeans 与 PCA 的直觉和应用 | 对数据聚类并可视化；PCA 降到 2 维 | sklearn 聚类/PCA 文档 | 两张图 |
+| D40 | 2027-01-26 | W6 | 特征工程 | 标准化、归一化、独热编码、缺失值、特征交叉 | 对泰坦尼克数据做特征工程 | Kaggle Learn Feature Engineering | 处理后的数据集 |
+| D41 | 2027-01-27 | W6 | 周六项目：泰坦尼克 | EDA→特征→模型→评估→结论；至少试 3 个模型 | 提交 Kaggle（可选）+ 项目报告 | Kaggle Titanic；sklearn 文档 | 项目 + 报告 |
+| D42 | 2027-01-28 | W6 | M1 验收 | 对照 M1 标准自检；补最弱的 2 项 | 写 M1 总结：会了什么、还差什么 | 全部笔记 | M1 验收通过 |
+| D43 | 2027-01-29 | W7 | 感知机与 MLP | 感知机→多层网络；为什么需要非线性；常见激活函数 | 手算一个 2 层网络的前向传播 | 3B1B 神经网络 1-2；《深度学习入门》3 章 | 手算过程 |
+| D44 | 2027-01-30 | W7 | 前向传播 | 矩阵形式的前向；batch；输出层设计 | numpy 实现 2 层 MLP 的前向 | 《深度学习入门》3 章 | forward.py |
+| D45 | 2027-01-31 | W7 | 损失函数 | MSE 与交叉熵；为什么分类用交叉熵；数值稳定性 | 实现并对比两个损失函数 | 《深度学习入门》4 章 | loss.py |
+| D46 | 2027-02-01 | W7 | 反向传播（手推） | 链式法则逐层推导；梯度形状；整理一页纸推导 | 手推 2 层 MLP 的梯度 | 3B1B 反向传播；《深度学习入门》5 章 | 一页纸推导 |
+| D47 | 2027-02-02 | W7 | 反向传播（代码） | numpy 实现完整 MLP 训练（MNIST 子集） | 训练到测试准确率 >95% | 《深度学习入门》5-6 章 | mlp_numpy.py |
+| D48 | 2027-02-03 | W7 | 周六：训练调试 | 梯度消失/爆炸/初始化；学习率；调参方法 | 对比不同初始化与学习率的训练曲线 | 本周代码；d2l 6 章（选） | 对比报告 |
+| D49 | 2027-02-04 | W7 | 复盘 | 整理手推与代码；读 Karpathy 反向传播博客 | 写《我理解的 backprop》 | Karpathy 博客；本周笔记 | 博客笔记 |
+| D50 | 2027-02-05 | W8 | 复习 Python | 重做 10 道错题；复习文件与类 | 一小时重写单词本 | 前 3 周笔记 | 重写完成 |
+| D51 | 2027-02-06 | W8 | 复习 NumPy/Pandas | 重做数据分析项目中的 3 个操作 | 不看代码复现 groupby/merge | 第 3 周笔记 | 复现成功 |
+| D52 | 2027-02-07 | W8 | 复习数学 | 重做梯度推导；复习矩阵乘与链式法则 | 默写公式表 | 第 4 周笔记 | 默写 ≥80% |
+| D53 | 2027-02-08 | W8 | 复习机器学习 | 重做线性/逻辑回归；复习评估指标 | 手算一个混淆矩阵 | 第 5-6 周笔记 | 手算正确 |
+| D54 | 2027-02-09 | W8 | 除夕：休息 | 不安排学习，陪家人 | — | — | 休息 |
+| D55 | 2027-02-10 | W8 | 春节：休息 | 不安排学习 | — | — | 休息 |
+| D56 | 2027-02-11 | W8 | 轻量复盘 | 翻一翻前 7 周笔记；整理没弄懂的 5 个问题 | 把问题写进下一阶段清单 | — | 问题清单 |
+| D57 | 2027-02-12 | W9 | PyTorch 张量 | tensor 创建、形状、device、dtype、索引、广播 | 把 NumPy 练习用 tensor 重写 10 个 | PyTorch 官方 Quickstart | tensor 练习 |
+| D58 | 2027-02-13 | W9 | autograd | requires_grad、backward、计算图、梯度累加 | 与手写梯度对比（线性回归） | PyTorch autograd 教程 | 梯度对比 |
+| D59 | 2027-02-14 | W9 | nn.Module 与训练循环 | nn.Linear、损失、优化器、zero_grad/step | 写第一个完整训练脚本 | PyTorch 官方训练流程教程 | train.py 跑通 |
+| D60 | 2027-02-15 | W9 | Dataset 与 DataLoader | Dataset/DataLoader/transforms/batch | 加载 MNIST，检查 batch 形状 | PyTorch DataLoader 教程 | 数据加载代码 |
+| D61 | 2027-02-16 | W9 | MNIST MLP | 训练、评估、保存、加载 | 测试集准确率 >97% | PyTorch 官方示例 | 模型文件 + 准确率 |
+| D62 | 2027-02-17 | W9 | 周六：训练技巧 | lr schedule、早停、TensorBoard、GPU | 对比 3 组超参 | PyTorch 文档；TensorBoard 教程 | 对比表 |
+| D63 | 2027-02-18 | W9 | 复盘 | 把 numpy MLP 改写成 PyTorch，对比差异 | 写《从 numpy 到 PyTorch 的 5 个差异》 | 本周代码 | 笔记 |
+| D64 | 2027-02-19 | W10 | 优化器 | SGD、Momentum、Adam、AdamW 的区别与适用场景 | 同一模型跑 4 组优化器对比 | PyTorch optim 文档；Ruder 博客 | 4 条曲线 |
+| D65 | 2027-02-20 | W10 | 正则化与归一化 | Dropout、Weight Decay、BatchNorm、数据增强 | 对比有无 BN/Dropout 的效果 | d2l 7 章；PyTorch 文档 | 对比实验 |
+| D66 | 2027-02-21 | W10 | CNN 直觉 | 卷积、池化、感受野、通道 | 手算一个卷积层的输出尺寸 | CS231n CNN 笔记 | 手算过程 |
+| D67 | 2027-02-22 | W10 | CNN 实现 | 用 PyTorch 写 LeNet | FashionMNIST 训练 | PyTorch CNN 教程 | CNN 训练脚本 |
+| D68 | 2027-02-23 | W10 | 迁移学习 | 预训练模型、冻结、微调 | 用 ResNet18 做小数据集分类 | PyTorch 迁移学习教程 | 微调脚本 |
+| D69 | 2027-02-24 | W10 | 周六项目：图像分类 | 数据→模型→训练→评估→错误分析 | 报告 + 混淆矩阵 | 本周全部代码 | 项目报告 |
+| D70 | 2027-02-25 | W10 | M2 验收 | 对照 M2 标准自检；补弱项 | 写 M2 总结 | 全部笔记 | M2 验收通过 |
+| D71 | 2027-02-26 | W11 | 序列模型与 RNN | RNN 直觉、长依赖、梯度问题；为什么需要 attention | 画一张 RNN 按时间展开的图 | colah LSTM 博客；李宏毅 RNN 讲 | RNN 展开图 |
+| D72 | 2027-02-27 | W11 | Attention 直觉 | Query/Key/Value；相似度；加权求和 | 手算 3 个 token 的 attention 权重 | Illustrated Transformer 前半 | 手算过程 |
+| D73 | 2027-02-28 | W11 | Scaled Dot-Product Attention | 公式、缩放因子、softmax、mask | numpy 实现并通过数值测试 | Attention 论文 3.2 节 | attention.py |
+| D74 | 2027-03-01 | W11 | Multi-Head Attention | 多头、拼接、线性投影、维度推导 | 实现 multi-head 并与单头对比 | Attention 论文 3.2.2 节 | multihead.py |
+| D75 | 2027-03-02 | W11 | 位置编码、残差、LayerNorm | 为什么需要位置信息；正弦编码；残差与归一化 | 实现三种组件并接入模型 | Attention 论文 3.5 节；Pre-LN 论文（选） | 组件代码 |
+| D76 | 2027-03-03 | W11 | 周六：论文精读（一） | 架构图、Encoder、Decoder、多头注意力；逐段读 | 画自己的 Transformer 架构图 | Attention Is All You Need | 架构图 |
+| D77 | 2027-03-04 | W11 | 论文精读（二）+ M3 | 训练设置、结果、消融实验；一页纸总结 | 录 5 分钟讲解，检查自己是否真懂 | 论文 4-6 节 | M3 验收 + 录音 |
+| D78 | 2027-03-05 | W12 | 组装 Transformer Block | Encoder/Decoder block 的代码结构 | 用 PyTorch 组装并跑通前向 | The Annotated Transformer | block.py |
+| D79 | 2027-03-06 | W12 | Toy 任务训练 | 复制任务、排序任务或字符级语言模型 | 选一个任务训练，观察 loss | nanoGPT（只看模型定义） | 训练脚本 |
+| D80 | 2027-03-07 | W12 | Tokenizer 与 BPE | 字符/词/BPE 的区别；手写简化 BPE | 训练一个自己的 tokenizer | minbpe 视频/代码（选） | tokenizer.py |
+| D81 | 2027-03-08 | W12 | 字符级文本生成 | 小 Transformer + 采样 | 训练并生成一段文本 | nanoGPT | 生成样例 |
+| D82 | 2027-03-09 | W12 | 训练调试与采样 | 过拟合小数据；temperature/top-k | 对比不同温度的生成效果 | 本周代码 | 对比表 |
+| D83 | 2027-03-10 | W12 | 周六：整理与画图 | README、架构图、关键代码注释 | 画一张 Transformer 数据流图 | 本周代码 | 项目 README |
+| D84 | 2027-03-11 | W12 | 周日：博客 | 写《图解 Transformer：从公式到代码》 | 发布到博客/知乎/掘金 | 全部笔记 | 博客发布 |
+| D85 | 2027-03-12 | W13 | LLM API 工程化 | OpenAI 兼容 API、chat template、流式输出(SSE)、重试/超时、token 计数与成本核算 | 写一个流式 CLI 聊天，记录每次请求的 token、耗时、费用 | 硅基流动；DeepSeek 开放平台；OpenAI API 参考 | stream_chat.py + 成本日志 |
+| D86 | 2027-03-13 | W13 | Prompt 工程与结构化输出 | JSON Schema、Function Calling、few-shot、CoT、结构化抽取；Prompt 注入初识 | 做一个信息抽取服务：输入文本，输出严格 JSON；写 10 条测试 | Anthropic Prompt Engineering；OpenAI Function Calling；Pydantic | extract.py + 10 条测试 |
+| D87 | 2027-03-14 | W13 | RAG 生产化（上） | 切分策略（固定/语义/父子）、embedding 选型、BM25+向量混合检索、metadata 过滤 | 对 docs/ 建混合索引，测 Recall@5，和纯向量检索对比 | llm-universe；Chroma；rank_bm25；pgvector | retriever.py + 对比表 |
+| D88 | 2027-03-15 | W13 | RAG 生产化（下） | Rerank、query rewrite、引用与上下文拼装；RAGAS / LLM-as-judge 评测 | 做 30 条 QA 评测集，比较 baseline / +混合检索 / +rerank | RAGAS；RAG 论文；DeepEval | eval 报告 + 错误分析 |
+| D89 | 2027-03-16 | W13 | FastAPI 服务化 | async 路由、Pydantic 请求/响应、SSE 流式、异常处理、日志、鉴权与限流 | 把 RAG 封装成 /chat 和 /search，自动生成 OpenAPI 文档 | FastAPI 官方文档；Pydantic | app.py + /docs 可访问 |
+| D90 | 2027-03-17 | W13 | 安全、缓存与可观测 | Prompt 注入与越权、PII、内容审核、Redis 缓存、Langfuse 追踪、成本/延迟指标 | 给服务加输入护栏、语义缓存、trace 和成本看板 | Langfuse；Redis 文档；OWASP LLM Top 10 | guard.py + trace 截图 |
+| D91 | 2027-03-18 | W13 | Docker 部署与 CI | Dockerfile、docker-compose（API+pgvector+Redis）、环境变量、健康检查、GitHub Actions | 一条命令本地起全套服务；CI 跑 lint + pytest | Docker Get Started；GitHub Actions | docker-compose.yml + CI 绿 |
+| D92 | 2027-03-19 | W14 | 项目立项 + 评测集 | 明确目标与指标（执行准确率/有效 SQL 率/P95/单次成本）；Docker 起 PostgreSQL + Chinook；建 50 题评测集 | 写 README 初稿 + 指标表；先准备 10 条问题跑通 | PostgreSQL Docker 镜像；Chinook；BIRD 指标 | eval/questions.jsonl（50 题） |
+| D93 | 2027-03-20 | W14 | Schema 抽取与检索 | 从 information_schema 抽取表/列/类型/主外键；生成紧凑 schema；schema linking/检索 | 写 schema_extractor.py，输出 JSON 与文本；实现按问题选 3-5 张表 | PostgreSQL information_schema；SQLGlot | schema.json + schema_retriever.py |
+| D94 | 2027-03-21 | W14 | Baseline SQL + 安全 | Prompt 设计、few-shot 示例选择；只读账号、LIMIT、5s 超时、SQL 安全校验 | 跑 30 题 baseline，记录有效 SQL 率与执行准确率 | SQLGlot；硅基流动/DeepSeek API | baseline 结果表 + guard.py |
+| D95 | 2027-03-22 | W14 | 执行反馈自修复 | 捕获语法/执行/空结果错误；错误信息回填重写；最多 2 次；对比修复前后 | 实现 repair loop，统计提升幅度与典型错误 | PostgreSQL EXPLAIN；SQLGlot | repair.py + 提升数据 |
+| D96 | 2027-03-23 | W14 | FastAPI 服务化 |  /query、/health、流式返回、鉴权、限流、请求校验、错误码 | 把 Text-to-SQL 封装成 HTTP 服务，写 5 个接口测试 | FastAPI；Pydantic | app.py + OpenAPI |
+| D97 | 2027-03-24 | W14 | 周六：评测、压测与错误分析 | 50 题评测；按选错表/漏 join/聚合错/语法错分类；locust 压测 P95 | 写 eval.py + 压测脚本 + 错误分析报告 | BIRD 指标；RAGAS；Locust | report.md + 压测曲线 |
+| D98 | 2027-03-25 | W14 | 周日：部署与作品集 | Docker Compose、Langfuse/日志、README、架构图、2 分钟 demo、技术博客；部署到可访问地址 | 录 demo；发布博客；把线上地址写进简历 | Docker；Langfuse | 项目一上线 + 博客 |
+| D99 | 2027-03-26 | W15 | Agent 架构与工具层 | 任务定义（查库+查文档+计算）；工具清单；ReAct 状态机；步数/token/时间预算；Pydantic 校验 | 画架构图与状态机；实现 sql_query/search_docs/calculator/finish 四个工具 | ReAct 论文；Anthropic Building Effective Agents；Pydantic | 设计文档 + tools.py |
+| D100 | 2027-03-27 | W15 | 手写 ReAct 主循环 | Thought/Action/Observation；解析模型输出；调用工具；最大步数；错误恢复；循环检测 | 不用框架手写 agent loop，跑通 3 个任务（含 1 个多步） | ReAct 论文；OpenAI Function Calling | agent.py + 3 条 trace |
+| D101 | 2027-03-28 | W15 | 记忆、Trace 与回放 | 会话历史管理；工具结果截断/摘要；trace JSONL；失败重放 | 加 trace 日志，复现一次失败并定位；实现 replay | 自己的代码；Langfuse | trace 文件 + 复盘 |
+| D102 | 2027-03-29 | W15 | MCP 工具化 | MCP 协议；把 sql_query/search_docs 暴露为 MCP 工具；写 server + client | 实现 MCP server，并用 client 调用成功 | Model Context Protocol | mcp_server.py + 调用截图 |
+| D103 | 2027-03-30 | W15 | Agent 评估与护栏 | 10 任务 golden set（含多步/歧义/越权）；成功率/步数/成本/延迟；与直接问模型对比；输入输出护栏 | 跑评测并填表；补 5 个安全测试 | RAGAS / DeepEval；OWASP LLM Top 10 | 评测报告 + 安全测试 |
+| D104 | 2027-03-31 | W15 | 周六：服务化与部署 | FastAPI /agent、SSE、鉴权、限流、Docker、健康检查、日志 | 把 Agent 封装成服务并部署；用 curl 和前端各测一次 | FastAPI；Docker | 线上 Agent API |
+| D105 | 2027-04-01 | W15 | 周日：整合与 M5 | 整合 Text-to-SQL + RAG；端到端“上传文档→提问→查库→回答”；README/架构图/视频/博客；对照 M5 | 录 2 分钟 demo；发布作品集；写复盘 | — | M5 验收 + 作品集 |
+| D106 | 2027-04-02 | W16 | 简历与项目叙事 | DB→LLM 应用转型叙事；STAR；把两个项目写成可追问的 6 条 bullet；一页版 + 详细版 | 写两版简历；找 3 个朋友挑刺；准备 1 分钟/3 分钟自我介绍 | 自己的项目；STAR 模板 | 简历 v1 + 项目 bullet |
+| D107 | 2027-04-03 | W16 | Python 手撕 | 数组、哈希、双指针、栈、队列、BFS/DFS、二分、堆；时间/空间复杂度 | 20 道 LeetCode（Easy 12 + Medium 8），每题写思路和复杂度 | LeetCode 中国；Hello 算法 | 20 题代码 + 错题本 |
+| D108 | 2027-04-04 | W16 | SQL 手撕 | JOIN、GROUP BY/HAVING、窗口函数、子查询、去重、TopN | 20 道 SQL 题（含 5 道窗口函数），在 PostgreSQL 上验证 | LeetCode 数据库题库；PostgreSQL 文档 | 20 条 SQL + 结果 |
+| D109 | 2027-04-05 | W16 | LLM 八股 | tokenizer、attention、KV cache、位置编码、RAG、Agent、LoRA、评估、成本、安全 | 整理 80 问答案；每个答案控制在 3 句话内；录音自述 | 《大模型基础》；Attention 论文；本项目笔记 | 80 问答案卡 |
+| D110 | 2027-04-06 | W16 | 系统设计 | 设计 RAG 问答、Agent 平台、Text-to-SQL 三个题：容量、存储、检索、缓存、限流、评测、成本 | 每个题画一张架构图，写 5 个关键取舍 | System Design Primer；小林 coding | 3 张架构图 + 取舍清单 |
+| D111 | 2027-04-07 | W16 | 模拟面试 | 项目深挖 + 八股 + 手撕 + 反问；控制 45 分钟；录音复盘 | 找朋友/社区做 2 轮模拟；列出 10 个答不好的问题 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
+| D112 | 2027-04-08 | W16 | 试水投递与复盘 | 30 家目标公司清单（AI 应用/数据智能/企业服务）；内推；跟进表；30 天补强计划 | 投 10 家试水；记录回复率；按 JD 反推补强 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
+| D113 | 2027-04-09 | W17 | Agent 岗位全景与项目叙事 | 对照 Agent JD 过一遍技能地图：LLM API/Prompt、RAG、工具调用、记忆、状态/检查点、预算、评测、Trace、MCP、部署；把 Text-to-SQL 与 ReAct 两个项目各写成 6 条 STAR bullet；准备 1 分钟/3 分钟自我介绍 | 录音 3 分钟；找朋友挑刺；把“为什么从 DB 转 LLM 应用”压成 3 句话 | Agent 面试题库；自己的项目 | 项目叙事 v2 + 录音 |
+| D114 | 2027-04-10 | W17 | RAG 深挖：从切分到评测 | 切分（固定/语义/父子）、hybrid retrieval、query rewrite、rerank、引用、权限、RAGAS/LLM-judge；用项目评测报告准备 10 个追问 | 画一张 RAG 数据流；每个环节说 1 个失败案例 + 1 个指标 | Agent 面试题库；自己的 RAG 评测报告 | RAG 追问卡 10 条 |
+| D115 | 2027-04-11 | W17 | Agent 运行机制：ReAct / 工具 / 记忆 | ReAct loop、workflow vs agent、tool registry + JSON Schema、function calling、短期/摘要/长期记忆、state/checkpoint、重试/超时/预算、fallback、HITL、MCP、multi-agent 边界 | 手画 agent loop；对着自己的代码讲 5 个失败模式 | Agent 面试题库；自己的 agent.py | Agent 机制一页图 |
+| D116 | 2027-04-12 | W17 | 评测、Trace 与工程化 | golden set、任务成功率、工具成功率、平均步数、P95 延迟、token 成本；Langfuse trace；线上监控/降级/幂等/缓存/限流；prompt injection、权限、沙箱 | 把项目评测表改成面试口述版；准备“线上出问题怎么排查”3 个案例 | Agent 面试题库；Langfuse | 评测与故障排查卡 |
+| D117 | 2027-04-13 | W17 | 系统设计：Agent 平台 + Text-to-SQL | 设计 Agent 平台（工具注册/版本、会话/记忆、预算、trace、评测、灰度、计费）与 Text-to-SQL Agent（大 schema、只读、超时、LIMIT、执行反馈）；做容量估算 | 每题白板 30 分钟，写 5 个关键取舍 | Agent 面试题库；System Design Primer | 2 张架构图 + 取舍清单 |
+| D118 | 2027-04-14 | W17 | 模拟面试 2 轮 | 45 分钟/轮：项目深挖 + Agent 专项 + 1 道 Python + 1 道 SQL + 反问；录音复盘 | 找朋友/社区做 2 轮；列出 10 个答不好的问题；当天补答案 | 自己的简历与项目 | 2 份复盘 + 修复清单 |
+| D119 | 2027-04-15 | W17 | 正式投递与 30 天补强 | 30 家目标公司（AI 应用/数据智能/企业服务/数据库/BI）；内推；跟进表；按 JD 反查缺口；30 天补强计划 | 投 10 家；记录回复率；把高频缺口补进下一版简历 | 招聘平台；自己的作品集 | 投递表 + 30 天计划 |
 
 ## 资料清单
 
